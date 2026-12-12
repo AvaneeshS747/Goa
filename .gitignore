@@ -1,0 +1,61 @@
+# ==============================================================================
+# Goa Project Root .gitignore
+# Only deployment/ (runtime code, configs, and no-Docker VPS scripts) is needed
+# for the VPS. All local raw data, PDFs, ETL scripts, SSH keys, and venvs
+# are ignored.
+# ==============================================================================
+
+# --- Secrets, Keys & Environment Files ---
+.env
+.env.*
+!.env.example
+!deployment/.env.example
+!deployment/nodocker/.env.example
+!deployment/config/**/*.example
+Goa
+Goa.pub
+*.pem
+*.key
+*id_rsa*
+*id_ed25519*
+
+# --- Python / Node / Build / OS Artifacts ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+node_modules/
+deployment/frontend/dist/
+deployment/--load
+*.log
+*.tar.gz
+*.bson.gz
+*.dump
+*.archive
+.DS_Store
+
+# --- Raw Electoral Rolls, Election PDFs & Archives (Not needed on VPS) ---
+/Bye Election Final roll/
+/Final SIR roll/
+/S05-2026-FIR-ENG/
+/SIR Draft roll/
+/Supplement 2/
+/Supplement 3/
+/Supplement 4/
+/eci_reports/
+/municipal council results/
+/sec_archive/
+/village panchayat results/
+/zilla panchayat results/
+
+# --- Local ETL, Diagnostics, Legacy Copies & Drafts (Superseded by deployment/) ---
+/goa_households/
+/frontend_data/
+/projects/
+/api/
+/homepage/
+/explorer/
+/*.py
+/GOA_*.md

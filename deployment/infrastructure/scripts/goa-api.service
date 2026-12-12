@@ -1,0 +1,28 @@
+# Optional systemd unit if deploying the backend directly on VPS 1 without Docker
+# Install at: /etc/systemd/system/goa-api.service
+
+[Unit]
+Description=Goa Election & Electors FastAPI Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=avaneesh-goa
+Group=avaneesh-goa
+WorkingDirectory=/home/avaneesh-goa/goa-deployment/backend
+EnvironmentFile=/home/avaneesh-goa/goa-deployment/.env
+ExecStart=/home/avaneesh-goa/goa-deployment/backend/venv/bin/uvicorn api.main:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=5
+
+# Memory safeguards for 1 GB RAM VPS
+MemoryMax=450M
+MemoryHigh=350M
+
+# Process hardening
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

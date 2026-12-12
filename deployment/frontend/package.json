@@ -1,0 +1,10 @@
+{
+  "name": "goa-electoral-frontend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Goa Election Atlas public dashboard and Goa Database Explorer static frontend",
+  "scripts": {
+    "build": "sh ./build.sh",
+    "clean": "rm -rf ./dist"
+  }
+}

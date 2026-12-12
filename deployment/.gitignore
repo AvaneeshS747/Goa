@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+!config/backend/*.example
+!config/frontend/*.example
+*.pem
+*.key
+*id_rsa*
+*id_ed25519*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.pytest_cache/
+
+# Node & frontend build output
+node_modules/
+frontend/dist/
+
+# Logs, backups, OS junk
+*.log
+*.dump
+*.archive
+.DS_Store

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goa Database Explorer</title>
+  <link rel="stylesheet" href="/explorer/assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge" aria-hidden="true">GOA</div>
+    </div>
+    <div class="auth-bar">
+      <label class="field">
+        <span>X-API-Key</span>
+        <input id="apiKeyInput" type="password" placeholder="Enter API key" autocomplete="off" />
+      </label>
+      <button id="connectBtn" class="btn primary" type="button">Connect &amp; Load</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="authNotice" class="banner hidden"></section>
+
+    <div class="explorer-layout">
+      <aside class="sidebar">
+        <h2>Databases &amp; Collections</h2>
+        <div id="dbTree" class="db-tree">
+          <p class="empty-hint">Enter your API key and click Connect to load databases.</p>
+        </div>
+      </aside>
+
+      <div class="detail-pane">
+        <div id="collectionEmpty" class="card empty-state">
+          <h3>Select a collection</h3>
+          <p>Choose any collection on the left to inspect its paginated records in table format.</p>
+        </div>
+
+        <div id="collectionDetail" class="hidden">
+          <div class="card">
+            <div class="card-head">
+              <h3>Search &amp; Filters</h3>
+              <span id="filterHint" class="muted-text"></span>
+            </div>
+            <div class="filters-toolbar">
+              <input id="searchInput" class="search-input" type="search" placeholder="Search records..." autocomplete="off" disabled />
+              <div class="filters-actions">
+                <button id="applyFiltersBtn" class="btn primary" type="button">Apply</button>
+                <button id="clearFiltersBtn" class="btn" type="button">Clear</button>
+              </div>
+            </div>
+            <div id="filtersContainer" class="filters-grid"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>Records</h3>
+              <span id="piiNotice" class="badge warn hidden">PII Fields Redacted</span>
+            </div>
+            <div class="table-wrap">
+              <table class="records-table">
+                <thead id="recordsHead"></thead>
+                <tbody id="recordsBody"></tbody>
+              </table>
+            </div>
+            <div class="records-footer">
+              <span id="recordsMeta" class="muted-text"></span>
+              <div class="records-pager">
+                <button id="prevPageBtn" class="btn" type="button" disabled>Previous</button>
+                <button id="nextPageBtn" class="btn" type="button" disabled>Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/explorer/assets/config.js"></script>
+  <script src="/explorer/assets/app.js"></script>
+</body>
+</html>

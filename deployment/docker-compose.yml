@@ -1,0 +1,71 @@
+# Goa Electoral Platform — Docker Compose Configuration (VPS 1 Application Server)
+# Note: MongoDB is intentionally NOT included here; it runs on separate VPS 2.
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    container_name: goa-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      DB_ENABLED: ${DB_ENABLED:-false}
+      SERVE_STATIC_FRONTEND: ${SERVE_STATIC_FRONTEND:-false}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    expose:
+      - "8000"
+    healthcheck:
+      # Liveness probe: allows backend & frontend to boot even before VPS 2 MongoDB is provisioned.
+      # Database readiness is exposed separately on /health and /health/ready.
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/live', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+    mem_limit: 512m
+    mem_reservation: 128m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - goa-internal
+
+  frontend:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/frontend.Dockerfile
+    container_name: goa-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      FRONTEND_API_BASE_URL: ${FRONTEND_API_BASE_URL:-}
+      FRONTEND_HOMEPAGE_DATA_URL: ${FRONTEND_HOMEPAGE_DATA_URL:-/home/assets/data.json}
+      FRONTEND_ENVIRONMENT: ${FRONTEND_ENVIRONMENT:-production}
+    ports:
+      - "${HTTP_PORT:-80}:80"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O - http://127.0.0.1/nginx-health >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+    mem_limit: 128m
+    mem_reservation: 32m
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - goa-internal
+
+networks:
+  goa-internal:
+    driver: bridge

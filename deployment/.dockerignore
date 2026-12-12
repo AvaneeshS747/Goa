@@ -1,0 +1,30 @@
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*id_rsa*
+*id_ed25519*
+
+# Local Python artifacts & tests
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.pytest_cache/
+backend/tests/
+
+# Local frontend build output & node artifacts (rebuilt cleanly inside frontend.Dockerfile)
+node_modules/
+frontend/dist/
+
+# Documentation, logs, dumps, OS & VCS metadata
+docs/
+README.md
+*.log
+*.dump
+*.archive
+.DS_Store
+.git/
