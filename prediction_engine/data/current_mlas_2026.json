@@ -1,0 +1,366 @@
+{
+  "1": {
+    "ac_no": 1,
+    "ac_name": "Mandrem",
+    "current_mla": "Shri. Jit Arolkar",
+    "current_party": "MGP",
+    "current_party_full": "Maharashtrawadi Gomantak Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "2": {
+    "ac_no": 2,
+    "ac_name": "Pernem",
+    "current_mla": "Shri. Pravin Arlekar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "3": {
+    "ac_no": 3,
+    "ac_name": "Bicholim",
+    "current_mla": "Shri. Chandrakant Shetye",
+    "current_party": "IND",
+    "current_party_full": "Independent",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "4": {
+    "ac_no": 4,
+    "ac_name": "Tivim",
+    "current_mla": "Shri. Nilkanth Halarnkar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "5": {
+    "ac_no": 5,
+    "ac_name": "Mapusa",
+    "current_mla": "Shri. Joshua De Souza",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "6": {
+    "ac_no": 6,
+    "ac_name": "Siolim",
+    "current_mla": "Smt. Delilah Lobo",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "7": {
+    "ac_no": 7,
+    "ac_name": "Saligao",
+    "current_mla": "Shri. Kedar Naik",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "8": {
+    "ac_no": 8,
+    "ac_name": "Calangute",
+    "current_mla": "Shri. Michael Lobo",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "9": {
+    "ac_no": 9,
+    "ac_name": "Porvorim",
+    "current_mla": "Shri. Rohan Khaunte",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "10": {
+    "ac_no": 10,
+    "ac_name": "Aldona",
+    "current_mla": "Shri. Carlos Ferreira",
+    "current_party": "INC",
+    "current_party_full": "Indian National Congress",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "11": {
+    "ac_no": 11,
+    "ac_name": "Panaji",
+    "current_mla": "Shri. Atanasio Monserrate",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "12": {
+    "ac_no": 12,
+    "ac_name": "Taleigao",
+    "current_mla": null,
+    "former_2022_mla": "Smt. Jennifer Monserrate",
+    "current_party": "VACANT",
+    "former_party": "BJP",
+    "status": "VACANT_EXPIRED",
+    "vacancy_note": "The MLA, elected from 12-Taleigao constituency has passed away on 19th July 2026. Refer Bulletin No 272 for details",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "13": {
+    "ac_no": 13,
+    "ac_name": "St. Cruz",
+    "current_mla": "Shri. Rodolfo Fernandes",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "14": {
+    "ac_no": 14,
+    "ac_name": "St. Andre",
+    "current_mla": "Shri. Viresh Borkar",
+    "current_party": "RGP",
+    "current_party_full": "Revolutionary Goans Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "15": {
+    "ac_no": 15,
+    "ac_name": "Cumbarjua",
+    "current_mla": "Shri. Rajesh Faldessai",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "16": {
+    "ac_no": 16,
+    "ac_name": "Maem",
+    "current_mla": "Shri. Premendra Shet",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "17": {
+    "ac_no": 17,
+    "ac_name": "Sanquelim",
+    "current_mla": "Shri. Pramod Sawant",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "18": {
+    "ac_no": 18,
+    "ac_name": "Poriem",
+    "current_mla": "Smt. Deviya Rane",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "19": {
+    "ac_no": 19,
+    "ac_name": "Valpoi",
+    "current_mla": "Shri. Vishwajit Rane",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "20": {
+    "ac_no": 20,
+    "ac_name": "Priol",
+    "current_mla": "Shri. Govind Gaude",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "21": {
+    "ac_no": 21,
+    "ac_name": "Ponda",
+    "current_mla": null,
+    "former_2022_mla": "Shri. Ravi Naik",
+    "current_party": "VACANT",
+    "former_party": "BJP",
+    "status": "VACANT_EXPIRED",
+    "vacancy_note": "The MLA, elected from 21-Ponda constituency has passed away on 15th October 2025. Refer Bulletin No 236 for details",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "22": {
+    "ac_no": 22,
+    "ac_name": "Shiroda",
+    "current_mla": "Shri. Subhash Shirodkar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "23": {
+    "ac_no": 23,
+    "ac_name": "Marcaim",
+    "current_mla": "Shri. Ramkrishna alias Sudin Dhavalikar",
+    "current_party": "MGP",
+    "current_party_full": "Maharashtrawadi Gomantak Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "24": {
+    "ac_no": 24,
+    "ac_name": "Mormugao",
+    "current_mla": "Shri. Sankalp Amonkar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "25": {
+    "ac_no": 25,
+    "ac_name": "Vasco Da Gama",
+    "current_mla": "Shri. Krishna Salkar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "26": {
+    "ac_no": 26,
+    "ac_name": "Dabolim",
+    "current_mla": "Shri. Mauvin Godinho",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "27": {
+    "ac_no": 27,
+    "ac_name": "Cortalim",
+    "current_mla": "Shri. Antonio Vas",
+    "current_party": "IND",
+    "current_party_full": "Independent",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "28": {
+    "ac_no": 28,
+    "ac_name": "Nuvem",
+    "current_mla": "Shri. Aleixo Sequeira",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "29": {
+    "ac_no": 29,
+    "ac_name": "Curtorim",
+    "current_mla": "Shri. Aleixo Lourenco",
+    "current_party": "IND",
+    "current_party_full": "Independent",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "30": {
+    "ac_no": 30,
+    "ac_name": "Fatorda",
+    "current_mla": "Shri. Vijai Sardesai",
+    "current_party": "GFP",
+    "current_party_full": "Goa Forward Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "31": {
+    "ac_no": 31,
+    "ac_name": "Margao",
+    "current_mla": "Shri. Digambar Kamat",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "32": {
+    "ac_no": 32,
+    "ac_name": "Benaulim",
+    "current_mla": "Shri. Venzy Viegas",
+    "current_party": "AAP",
+    "current_party_full": "Aam Aadmi Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "33": {
+    "ac_no": 33,
+    "ac_name": "Navelim",
+    "current_mla": "Shri. Ulhas Tuenkar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "34": {
+    "ac_no": 34,
+    "ac_name": "Cuncolim",
+    "current_mla": "Shri. Yuri Alemao",
+    "current_party": "INC",
+    "current_party_full": "Indian National Congress",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "35": {
+    "ac_no": 35,
+    "ac_name": "Velim",
+    "current_mla": "Shri. Cruz Silva",
+    "current_party": "AAP",
+    "current_party_full": "Aam Aadmi Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "36": {
+    "ac_no": 36,
+    "ac_name": "Quepem",
+    "current_mla": "Shri. Altone D\u2019Costa",
+    "current_party": "INC",
+    "current_party_full": "Indian National Congress",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "37": {
+    "ac_no": 37,
+    "ac_name": "Curchorem",
+    "current_mla": "Shri. Nilesh Cabral",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "38": {
+    "ac_no": 38,
+    "ac_name": "Sanvordem",
+    "current_mla": "Dr. Ganesh Gaunker",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "39": {
+    "ac_no": 39,
+    "ac_name": "Sanguem",
+    "current_mla": "Shri. Subhash Phal Dessai",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  },
+  "40": {
+    "ac_no": 40,
+    "ac_name": "Canacona",
+    "current_mla": "Shri. Ramesh Tawadkar",
+    "current_party": "BJP",
+    "current_party_full": "Bharatiya Janata Party",
+    "status": "ACTIVE",
+    "source": "goavidhansabha.gov.in/mlas.php (updated 2026-12-12)"
+  }
+}

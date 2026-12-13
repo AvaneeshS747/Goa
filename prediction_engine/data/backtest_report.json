@@ -1,0 +1,409 @@
+{
+  "years": {
+    "2012": {
+      "n_acs": 40,
+      "seat_accuracy": 0.55,
+      "seat_hits": 22,
+      "top2_accuracy": 0.9,
+      "mae_pct_pts": 4.16,
+      "rmse_pct_pts": 10.08,
+      "sample_misses": [
+        {
+          "year": 2012,
+          "ac_no": 3,
+          "ac_name": "Bicholim",
+          "actual_winner": "IND",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 39.7,
+          "pred_share": 49.4
+        },
+        {
+          "year": 2012,
+          "ac_no": 8,
+          "ac_name": "Calangute",
+          "actual_winner": "BJP",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 53.9,
+          "pred_share": 52.0
+        },
+        {
+          "year": 2012,
+          "ac_no": 9,
+          "ac_name": "Porvorim",
+          "actual_winner": "IND",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 49.3,
+          "pred_share": 80.9
+        },
+        {
+          "year": 2012,
+          "ac_no": 10,
+          "ac_name": "Aldona",
+          "actual_winner": "BJP",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 55.8,
+          "pred_share": 56.8
+        },
+        {
+          "year": 2012,
+          "ac_no": 12,
+          "ac_name": "Taleigao",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 50.9,
+          "pred_share": 45.4
+        },
+        {
+          "year": 2012,
+          "ac_no": 14,
+          "ac_name": "St. Andre",
+          "actual_winner": "BJP",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 51.2,
+          "pred_share": 63.7
+        },
+        {
+          "year": 2012,
+          "ac_no": 15,
+          "ac_name": "Cumbarjua",
+          "actual_winner": "IND",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 51.0,
+          "pred_share": 59.5
+        },
+        {
+          "year": 2012,
+          "ac_no": 17,
+          "ac_name": "Sanquelim",
+          "actual_winner": "BJP",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 66.0,
+          "pred_share": 50.7
+        },
+        {
+          "year": 2012,
+          "ac_no": 21,
+          "ac_name": "Ponda",
+          "actual_winner": "MGP",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 54.5,
+          "pred_share": 52.8
+        },
+        {
+          "year": 2012,
+          "ac_no": 27,
+          "ac_name": "Cortalim",
+          "actual_winner": "OTH",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 43.5,
+          "pred_share": 42.2
+        },
+        {
+          "year": 2012,
+          "ac_no": 28,
+          "ac_name": "Nuvem",
+          "actual_winner": "OTH",
+          "pred_winner": "INC",
+          "hit": false,
+          "actual_share": 56.9,
+          "pred_share": 92.4
+        },
+        {
+          "year": 2012,
+          "ac_no": 30,
+          "ac_name": "Fatorda",
+          "actual_winner": "IND",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 53.9,
+          "pred_share": 53.3
+        }
+      ]
+    },
+    "2017": {
+      "n_acs": 40,
+      "seat_accuracy": 0.575,
+      "seat_hits": 23,
+      "top2_accuracy": 0.9,
+      "mae_pct_pts": 4.29,
+      "rmse_pct_pts": 8.58,
+      "sample_misses": [
+        {
+          "year": 2017,
+          "ac_no": 1,
+          "ac_name": "Mandrem",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 59.9,
+          "pred_share": 45.8
+        },
+        {
+          "year": 2017,
+          "ac_no": 2,
+          "ac_name": "Pernem",
+          "actual_winner": "MGP",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 57.8,
+          "pred_share": 52.7
+        },
+        {
+          "year": 2017,
+          "ac_no": 4,
+          "ac_name": "Tivim",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 49.6,
+          "pred_share": 47.1
+        },
+        {
+          "year": 2017,
+          "ac_no": 6,
+          "ac_name": "Siolim",
+          "actual_winner": "GFP",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 43.8,
+          "pred_share": 55.8
+        },
+        {
+          "year": 2017,
+          "ac_no": 7,
+          "ac_name": "Saligao",
+          "actual_winner": "GFP",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 46.7,
+          "pred_share": 48.5
+        },
+        {
+          "year": 2017,
+          "ac_no": 12,
+          "ac_name": "Taleigao",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 51.7,
+          "pred_share": 54.6
+        },
+        {
+          "year": 2017,
+          "ac_no": 13,
+          "ac_name": "St. Cruz",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 28.3,
+          "pred_share": 29.5
+        },
+        {
+          "year": 2017,
+          "ac_no": 18,
+          "ac_name": "Poriem",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 55.4,
+          "pred_share": 48.1
+        },
+        {
+          "year": 2017,
+          "ac_no": 19,
+          "ac_name": "Valpoi",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 54.0,
+          "pred_share": 60.1
+        },
+        {
+          "year": 2017,
+          "ac_no": 20,
+          "ac_name": "Priol",
+          "actual_winner": "IND",
+          "pred_winner": "MGP",
+          "hit": false,
+          "actual_share": 57.2,
+          "pred_share": 48.3
+        },
+        {
+          "year": 2017,
+          "ac_no": 22,
+          "ac_name": "Siroda",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 45.7,
+          "pred_share": 50.5
+        },
+        {
+          "year": 2017,
+          "ac_no": 27,
+          "ac_name": "Cortalim",
+          "actual_winner": "BJP",
+          "pred_winner": "OTH",
+          "hit": false,
+          "actual_share": 24.3,
+          "pred_share": 38.2
+        }
+      ]
+    },
+    "2022": {
+      "n_acs": 40,
+      "seat_accuracy": 0.475,
+      "seat_hits": 19,
+      "top2_accuracy": 0.775,
+      "mae_pct_pts": 5.34,
+      "rmse_pct_pts": 9.46,
+      "sample_misses": [
+        {
+          "year": 2022,
+          "ac_no": 1,
+          "ac_name": "Mandrem",
+          "actual_winner": "MGP",
+          "pred_winner": "IND",
+          "hit": false,
+          "actual_share": 35.4,
+          "pred_share": 39.7
+        },
+        {
+          "year": 2022,
+          "ac_no": 3,
+          "ac_name": "Bicholim",
+          "actual_winner": "IND",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 37.6,
+          "pred_share": 37.6
+        },
+        {
+          "year": 2022,
+          "ac_no": 6,
+          "ac_name": "Siolim",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 39.2,
+          "pred_share": 53.6
+        },
+        {
+          "year": 2022,
+          "ac_no": 7,
+          "ac_name": "Saligao",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 45.4,
+          "pred_share": 49.9
+        },
+        {
+          "year": 2022,
+          "ac_no": 10,
+          "ac_name": "Aldona",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 41.9,
+          "pred_share": 51.2
+        },
+        {
+          "year": 2022,
+          "ac_no": 13,
+          "ac_name": "St. Cruz",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 39.6,
+          "pred_share": 66.7
+        },
+        {
+          "year": 2022,
+          "ac_no": 14,
+          "ac_name": "St. Andre",
+          "actual_winner": "RGP",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 33.4,
+          "pred_share": 58.4
+        },
+        {
+          "year": 2022,
+          "ac_no": 15,
+          "ac_name": "Cumbarjua",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 31.9,
+          "pred_share": 55.3
+        },
+        {
+          "year": 2022,
+          "ac_no": 16,
+          "ac_name": "Maem",
+          "actual_winner": "BJP",
+          "pred_winner": "MGP",
+          "hit": false,
+          "actual_share": 31.3,
+          "pred_share": 40.3
+        },
+        {
+          "year": 2022,
+          "ac_no": 18,
+          "ac_name": "Poriem",
+          "actual_winner": "BJP",
+          "pred_winner": "AAP",
+          "hit": false,
+          "actual_share": 62.1,
+          "pred_share": 34.2
+        },
+        {
+          "year": 2022,
+          "ac_no": 20,
+          "ac_name": "Priol",
+          "actual_winner": "BJP",
+          "pred_winner": "MGP",
+          "hit": false,
+          "actual_share": 39.6,
+          "pred_share": 42.0
+        },
+        {
+          "year": 2022,
+          "ac_no": 24,
+          "ac_name": "Mormugao",
+          "actual_winner": "INC",
+          "pred_winner": "BJP",
+          "hit": false,
+          "actual_share": 54.0,
+          "pred_share": 55.5
+        }
+      ]
+    }
+  },
+  "overall_oof_mae_pct_pts": 4.6,
+  "party_residual_sd": {
+    "BJP": 0.1399,
+    "INC": 0.1678,
+    "MGP": 0.1545,
+    "AAP": 0.0683,
+    "GFP": 0.1706,
+    "RGP": 0.0734,
+    "SHS": 0.0214,
+    "NCP": 0.106,
+    "AITC": 0.1018,
+    "IND": 0.1492,
+    "OTH": 0.1165
+  },
+  "feature_count": 50
+}

@@ -1,0 +1,602 @@
+{
+  "1": {
+    "counts": {
+      "hindu": 27643,
+      "catholic": 3873,
+      "unknown": 1185,
+      "muslim": 37,
+      "other": 33
+    },
+    "total": 32771,
+    "hindu_pct": 87.52,
+    "catholic_pct": 12.26,
+    "muslim_pct": 0.12,
+    "other_pct": 0.1,
+    "unknown_pct": 3.62
+  },
+  "2": {
+    "counts": {
+      "hindu": 29232,
+      "catholic": 1602,
+      "unknown": 867,
+      "other": 690,
+      "muslim": 109
+    },
+    "total": 32500,
+    "hindu_pct": 92.41,
+    "catholic_pct": 5.06,
+    "muslim_pct": 0.34,
+    "other_pct": 2.18,
+    "unknown_pct": 2.67
+  },
+  "3": {
+    "counts": {
+      "hindu": 24929,
+      "muslim": 1528,
+      "unknown": 1150,
+      "catholic": 445,
+      "other": 260
+    },
+    "total": 28312,
+    "hindu_pct": 91.78,
+    "catholic_pct": 1.64,
+    "muslim_pct": 5.63,
+    "other_pct": 0.96,
+    "unknown_pct": 4.06
+  },
+  "4": {
+    "counts": {
+      "hindu": 21292,
+      "catholic": 3876,
+      "unknown": 1967,
+      "muslim": 584,
+      "other": 52
+    },
+    "total": 27771,
+    "hindu_pct": 82.51,
+    "catholic_pct": 15.02,
+    "muslim_pct": 2.26,
+    "other_pct": 0.2,
+    "unknown_pct": 7.08
+  },
+  "5": {
+    "counts": {
+      "hindu": 18434,
+      "catholic": 3348,
+      "unknown": 2618,
+      "muslim": 2118,
+      "other": 76
+    },
+    "total": 26594,
+    "hindu_pct": 76.89,
+    "catholic_pct": 13.96,
+    "muslim_pct": 8.83,
+    "other_pct": 0.32,
+    "unknown_pct": 9.84
+  },
+  "6": {
+    "counts": {
+      "hindu": 19560,
+      "catholic": 6018,
+      "unknown": 2302,
+      "muslim": 530,
+      "other": 31
+    },
+    "total": 28441,
+    "hindu_pct": 74.83,
+    "catholic_pct": 23.02,
+    "muslim_pct": 2.03,
+    "other_pct": 0.12,
+    "unknown_pct": 8.09
+  },
+  "7": {
+    "counts": {
+      "hindu": 16576,
+      "catholic": 5188,
+      "unknown": 2365,
+      "muslim": 928,
+      "other": 112
+    },
+    "total": 25169,
+    "hindu_pct": 72.69,
+    "catholic_pct": 22.75,
+    "muslim_pct": 4.07,
+    "other_pct": 0.49,
+    "unknown_pct": 9.4
+  },
+  "8": {
+    "counts": {
+      "hindu": 11503,
+      "catholic": 9109,
+      "unknown": 2431,
+      "muslim": 485,
+      "other": 36
+    },
+    "total": 23564,
+    "hindu_pct": 54.43,
+    "catholic_pct": 43.1,
+    "muslim_pct": 2.29,
+    "other_pct": 0.17,
+    "unknown_pct": 10.32
+  },
+  "9": {
+    "counts": {
+      "hindu": 17315,
+      "catholic": 4203,
+      "unknown": 2442,
+      "muslim": 1136,
+      "other": 120
+    },
+    "total": 25216,
+    "hindu_pct": 76.03,
+    "catholic_pct": 18.46,
+    "muslim_pct": 4.99,
+    "other_pct": 0.53,
+    "unknown_pct": 9.68
+  },
+  "10": {
+    "counts": {
+      "hindu": 15554,
+      "catholic": 7516,
+      "unknown": 2234,
+      "muslim": 627,
+      "other": 58
+    },
+    "total": 25989,
+    "hindu_pct": 65.48,
+    "catholic_pct": 31.64,
+    "muslim_pct": 2.64,
+    "other_pct": 0.24,
+    "unknown_pct": 8.6
+  },
+  "11": {
+    "counts": {
+      "hindu": 12163,
+      "catholic": 4064,
+      "unknown": 1441,
+      "muslim": 1088,
+      "other": 70
+    },
+    "total": 18826,
+    "hindu_pct": 69.96,
+    "catholic_pct": 23.38,
+    "muslim_pct": 6.26,
+    "other_pct": 0.4,
+    "unknown_pct": 7.65
+  },
+  "12": {
+    "counts": {
+      "hindu": 17314,
+      "catholic": 5418,
+      "unknown": 2389,
+      "muslim": 1863,
+      "other": 120
+    },
+    "total": 27104,
+    "hindu_pct": 70.05,
+    "catholic_pct": 21.92,
+    "muslim_pct": 7.54,
+    "other_pct": 0.49,
+    "unknown_pct": 8.81
+  },
+  "13": {
+    "counts": {
+      "hindu": 14033,
+      "catholic": 6233,
+      "unknown": 3156,
+      "muslim": 2598,
+      "other": 92
+    },
+    "total": 26112,
+    "hindu_pct": 61.13,
+    "catholic_pct": 27.15,
+    "muslim_pct": 11.32,
+    "other_pct": 0.4,
+    "unknown_pct": 12.09
+  },
+  "14": {
+    "counts": {
+      "hindu": 10655,
+      "catholic": 6577,
+      "unknown": 1172,
+      "muslim": 257,
+      "other": 28
+    },
+    "total": 18689,
+    "hindu_pct": 60.83,
+    "catholic_pct": 37.55,
+    "muslim_pct": 1.47,
+    "other_pct": 0.16,
+    "unknown_pct": 6.27
+  },
+  "15": {
+    "counts": {
+      "hindu": 17099,
+      "catholic": 5605,
+      "unknown": 1777,
+      "muslim": 628,
+      "other": 61
+    },
+    "total": 25170,
+    "hindu_pct": 73.09,
+    "catholic_pct": 23.96,
+    "muslim_pct": 2.68,
+    "other_pct": 0.26,
+    "unknown_pct": 7.06
+  },
+  "16": {
+    "counts": {
+      "hindu": 25059,
+      "unknown": 1087,
+      "catholic": 990,
+      "muslim": 734,
+      "other": 13
+    },
+    "total": 27883,
+    "hindu_pct": 93.52,
+    "catholic_pct": 3.69,
+    "muslim_pct": 2.74,
+    "other_pct": 0.05,
+    "unknown_pct": 3.9
+  },
+  "17": {
+    "counts": {
+      "hindu": 21184,
+      "unknown": 1055,
+      "muslim": 893,
+      "other": 724,
+      "catholic": 360
+    },
+    "total": 24216,
+    "hindu_pct": 91.46,
+    "catholic_pct": 1.55,
+    "muslim_pct": 3.86,
+    "other_pct": 3.13,
+    "unknown_pct": 4.36
+  },
+  "18": {
+    "counts": {
+      "hindu": 31290,
+      "muslim": 1163,
+      "unknown": 926,
+      "catholic": 171,
+      "other": 117
+    },
+    "total": 33667,
+    "hindu_pct": 95.57,
+    "catholic_pct": 0.52,
+    "muslim_pct": 3.55,
+    "other_pct": 0.36,
+    "unknown_pct": 2.75
+  },
+  "19": {
+    "counts": {
+      "hindu": 25519,
+      "muslim": 2738,
+      "unknown": 1589,
+      "catholic": 982,
+      "other": 33
+    },
+    "total": 30861,
+    "hindu_pct": 87.18,
+    "catholic_pct": 3.35,
+    "muslim_pct": 9.35,
+    "other_pct": 0.11,
+    "unknown_pct": 5.15
+  },
+  "20": {
+    "counts": {
+      "hindu": 28574,
+      "catholic": 697,
+      "unknown": 482,
+      "muslim": 478,
+      "other": 5
+    },
+    "total": 30236,
+    "hindu_pct": 96.03,
+    "catholic_pct": 2.34,
+    "muslim_pct": 1.61,
+    "other_pct": 0.02,
+    "unknown_pct": 1.59
+  },
+  "21": {
+    "counts": {
+      "hindu": 20850,
+      "muslim": 3134,
+      "unknown": 2762,
+      "catholic": 2276,
+      "other": 86
+    },
+    "total": 29108,
+    "hindu_pct": 79.14,
+    "catholic_pct": 8.64,
+    "muslim_pct": 11.9,
+    "other_pct": 0.33,
+    "unknown_pct": 9.49
+  },
+  "22": {
+    "counts": {
+      "hindu": 21451,
+      "catholic": 4727,
+      "unknown": 1448,
+      "muslim": 789,
+      "other": 25
+    },
+    "total": 28440,
+    "hindu_pct": 79.47,
+    "catholic_pct": 17.51,
+    "muslim_pct": 2.92,
+    "other_pct": 0.09,
+    "unknown_pct": 5.09
+  },
+  "23": {
+    "counts": {
+      "hindu": 24958,
+      "catholic": 805,
+      "unknown": 659,
+      "muslim": 609,
+      "other": 11
+    },
+    "total": 27042,
+    "hindu_pct": 94.6,
+    "catholic_pct": 3.05,
+    "muslim_pct": 2.31,
+    "other_pct": 0.04,
+    "unknown_pct": 2.44
+  },
+  "24": {
+    "counts": {
+      "hindu": 12281,
+      "muslim": 2137,
+      "unknown": 1784,
+      "catholic": 1172,
+      "other": 51
+    },
+    "total": 17425,
+    "hindu_pct": 78.52,
+    "catholic_pct": 7.49,
+    "muslim_pct": 13.66,
+    "other_pct": 0.33,
+    "unknown_pct": 10.24
+  },
+  "25": {
+    "counts": {
+      "hindu": 17806,
+      "unknown": 4342,
+      "muslim": 3932,
+      "catholic": 2903,
+      "other": 95
+    },
+    "total": 29078,
+    "hindu_pct": 71.98,
+    "catholic_pct": 11.74,
+    "muslim_pct": 15.9,
+    "other_pct": 0.38,
+    "unknown_pct": 14.93
+  },
+  "26": {
+    "counts": {
+      "hindu": 15516,
+      "catholic": 3819,
+      "unknown": 2704,
+      "muslim": 1775,
+      "other": 123
+    },
+    "total": 23937,
+    "hindu_pct": 73.07,
+    "catholic_pct": 17.99,
+    "muslim_pct": 8.36,
+    "other_pct": 0.58,
+    "unknown_pct": 11.3
+  },
+  "27": {
+    "counts": {
+      "hindu": 13281,
+      "catholic": 9980,
+      "unknown": 3893,
+      "muslim": 1513,
+      "other": 100
+    },
+    "total": 28767,
+    "hindu_pct": 53.39,
+    "catholic_pct": 40.12,
+    "muslim_pct": 6.08,
+    "other_pct": 0.4,
+    "unknown_pct": 13.53
+  },
+  "28": {
+    "counts": {
+      "catholic": 20995,
+      "hindu": 3412,
+      "unknown": 1766,
+      "muslim": 258,
+      "other": 46
+    },
+    "total": 26477,
+    "hindu_pct": 13.81,
+    "catholic_pct": 84.96,
+    "muslim_pct": 1.04,
+    "other_pct": 0.19,
+    "unknown_pct": 6.67
+  },
+  "29": {
+    "counts": {
+      "catholic": 15629,
+      "hindu": 7866,
+      "unknown": 2535,
+      "muslim": 1941,
+      "other": 70
+    },
+    "total": 28041,
+    "hindu_pct": 30.84,
+    "catholic_pct": 61.28,
+    "muslim_pct": 7.61,
+    "other_pct": 0.27,
+    "unknown_pct": 9.04
+  },
+  "30": {
+    "counts": {
+      "hindu": 12894,
+      "catholic": 10283,
+      "muslim": 2296,
+      "unknown": 2128,
+      "other": 83
+    },
+    "total": 27684,
+    "hindu_pct": 50.45,
+    "catholic_pct": 40.24,
+    "muslim_pct": 8.98,
+    "other_pct": 0.32,
+    "unknown_pct": 7.69
+  },
+  "31": {
+    "counts": {
+      "hindu": 14777,
+      "catholic": 4696,
+      "muslim": 4227,
+      "unknown": 2760,
+      "other": 126
+    },
+    "total": 26586,
+    "hindu_pct": 62.02,
+    "catholic_pct": 19.71,
+    "muslim_pct": 17.74,
+    "other_pct": 0.53,
+    "unknown_pct": 10.38
+  },
+  "32": {
+    "counts": {
+      "catholic": 21462,
+      "hindu": 3478,
+      "unknown": 2271,
+      "muslim": 544,
+      "other": 48
+    },
+    "total": 27803,
+    "hindu_pct": 13.62,
+    "catholic_pct": 84.06,
+    "muslim_pct": 2.13,
+    "other_pct": 0.19,
+    "unknown_pct": 8.17
+  },
+  "33": {
+    "counts": {
+      "catholic": 9662,
+      "hindu": 9311,
+      "muslim": 3934,
+      "unknown": 3002,
+      "other": 80
+    },
+    "total": 25989,
+    "hindu_pct": 40.51,
+    "catholic_pct": 42.03,
+    "muslim_pct": 17.11,
+    "other_pct": 0.35,
+    "unknown_pct": 11.55
+  },
+  "34": {
+    "counts": {
+      "catholic": 12778,
+      "hindu": 11400,
+      "unknown": 2056,
+      "muslim": 1551,
+      "other": 41
+    },
+    "total": 27826,
+    "hindu_pct": 44.24,
+    "catholic_pct": 49.58,
+    "muslim_pct": 6.02,
+    "other_pct": 0.16,
+    "unknown_pct": 7.39
+  },
+  "35": {
+    "counts": {
+      "catholic": 20634,
+      "hindu": 5336,
+      "unknown": 2766,
+      "muslim": 1014,
+      "other": 45
+    },
+    "total": 29795,
+    "hindu_pct": 19.74,
+    "catholic_pct": 76.34,
+    "muslim_pct": 3.75,
+    "other_pct": 0.17,
+    "unknown_pct": 9.28
+  },
+  "36": {
+    "counts": {
+      "hindu": 21155,
+      "catholic": 9114,
+      "unknown": 1392,
+      "muslim": 853,
+      "other": 21
+    },
+    "total": 32535,
+    "hindu_pct": 67.93,
+    "catholic_pct": 29.27,
+    "muslim_pct": 2.74,
+    "other_pct": 0.07,
+    "unknown_pct": 4.28
+  },
+  "37": {
+    "counts": {
+      "hindu": 16441,
+      "catholic": 6878,
+      "unknown": 1750,
+      "muslim": 1627,
+      "other": 32
+    },
+    "total": 26728,
+    "hindu_pct": 65.82,
+    "catholic_pct": 27.54,
+    "muslim_pct": 6.51,
+    "other_pct": 0.13,
+    "unknown_pct": 6.55
+  },
+  "38": {
+    "counts": {
+      "hindu": 24086,
+      "catholic": 1792,
+      "unknown": 1652,
+      "muslim": 1222,
+      "other": 18
+    },
+    "total": 28770,
+    "hindu_pct": 88.82,
+    "catholic_pct": 6.61,
+    "muslim_pct": 4.51,
+    "other_pct": 0.07,
+    "unknown_pct": 5.74
+  },
+  "39": {
+    "counts": {
+      "hindu": 18616,
+      "catholic": 5308,
+      "unknown": 1275,
+      "muslim": 910,
+      "other": 161
+    },
+    "total": 26270,
+    "hindu_pct": 74.48,
+    "catholic_pct": 21.24,
+    "muslim_pct": 3.64,
+    "other_pct": 0.64,
+    "unknown_pct": 4.85
+  },
+  "40": {
+    "counts": {
+      "hindu": 26460,
+      "catholic": 5900,
+      "unknown": 1001,
+      "muslim": 280,
+      "other": 14
+    },
+    "total": 33655,
+    "hindu_pct": 81.03,
+    "catholic_pct": 18.07,
+    "muslim_pct": 0.86,
+    "other_pct": 0.04,
+    "unknown_pct": 2.97
+  }
+}

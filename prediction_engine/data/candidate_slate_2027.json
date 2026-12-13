@@ -1,0 +1,3274 @@
+{
+  "1": {
+    "ac_no": 1,
+    "ac_name": "Mandrem",
+    "current_mla": "Shri. Jit Arolkar",
+    "current_party": "MGP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "MGP": {
+        "candidate_id": "CAND_0690",
+        "name": "Shri. Jit Arolkar",
+        "party": "MGP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "MGP",
+        "share_2022": 35.04,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0689",
+        "name": "Dayanand Raghunath Sopte",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 32.63,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "IND": {
+        "candidate_id": "CAND_0212",
+        "name": "Parsekar Laxmikant",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 19.6,
+        "total_wins": 2,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "GFP": {
+        "candidate_id": "CAND_0699",
+        "name": "Deepak Bhalchandra Kalangutkar",
+        "party": "GFP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.65,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0700",
+        "name": "Sunayana Rajanikant Gawde",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.11,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Mandrem)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "AAP": {
+        "candidate_id": null,
+        "name": "AAP Candidate (Mandrem)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Mandrem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "2": {
+    "ac_no": 2,
+    "ac_name": "Pernem",
+    "current_mla": "Shri. Pravin Arlekar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0705",
+        "name": "Shri. Pravin Arlekar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 44.73,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0706",
+        "name": "Rajan Babuso Korgaonkar",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 33.03,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0707",
+        "name": "Sujay D. Mhapsekar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.43,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0708",
+        "name": "Jitendra Yeshwant Gaonkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.26,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0709",
+        "name": "Vishnudas Korgaonkar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.95,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": null,
+        "name": "AAP Candidate (Pernem)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Pernem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "3": {
+    "ac_no": 3,
+    "ac_name": "Bicholim",
+    "current_mla": "Shri. Chandrakant Shetye",
+    "current_party": "IND",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "IND": {
+        "candidate_id": "CAND_0713",
+        "name": "Shri. Chandrakant Shetye",
+        "party": "IND",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "IND",
+        "share_2022": 37.12,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0222",
+        "name": "Naresh Rajaram Sawal",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 35.89,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0013",
+        "name": "Patnekar Rajesh Tulshidas",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 19.86,
+        "total_wins": 2,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0714",
+        "name": "Meghashyam Vaman Raut",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.53,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0715",
+        "name": "Anish Avinash Naik",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.29,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": null,
+        "name": "AAP Candidate (Bicholim)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Bicholim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "4": {
+    "ac_no": 4,
+    "ac_name": "Tivim",
+    "current_mla": "Shri. Nilkanth Halarnkar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0018",
+        "name": "Shri. Nilkanth Halarnkar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 39.34,
+        "total_wins": 3,
+        "role": "Incumbent MLA"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0716",
+        "name": "Kavita Kandolkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 30.77,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0717",
+        "name": "Tukaram Bharat Parab",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 21.11,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0718",
+        "name": "Aman Lotlikar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.27,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0719",
+        "name": "Udai Salkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.76,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Tivim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Tivim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "5": {
+    "ac_no": 5,
+    "ac_name": "Mapusa",
+    "current_mla": "Shri. Joshua De Souza",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0692",
+        "name": "Shri. Joshua De Souza",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 44.06,
+        "total_wins": 2,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0693",
+        "name": "Sudhir Rama Kandolkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 36.94,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0722",
+        "name": "Rahul Mhambre",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.53,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0723",
+        "name": "Tarak Arolkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.9,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0724",
+        "name": "Rohan Salgaonkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.3,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Mapusa)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Mapusa)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "6": {
+    "ac_no": 6,
+    "ac_name": "Siolim",
+    "current_mla": "Smt. Delilah Lobo",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0728",
+        "name": "Smt. Delilah Lobo",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 38.89,
+        "total_wins": 1,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0729",
+        "name": "Gauresh Mandrekar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 12.78,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0542",
+        "name": "Patrick Savio Almeida",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.94,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0541",
+        "name": "Vishnu Mhaddu Naik",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.58,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Siolim)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Siolim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "7": {
+    "ac_no": 7,
+    "ac_name": "Saligao",
+    "current_mla": "Shri. Kedar Naik",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0738",
+        "name": "Shri. Kedar Naik",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 44.97,
+        "total_wins": 1,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0739",
+        "name": "Rohan Kalangutkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 8.63,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0740",
+        "name": "Mario Venancio Cordeiro",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.79,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0741",
+        "name": "Rupesh Damodar Naik",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.6,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0742",
+        "name": "Bholanath Ghadi Sakhalkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.58,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Saligao)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Saligao)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "8": {
+    "ac_no": 8,
+    "ac_name": "Calangute",
+    "current_mla": "Shri. Michael Lobo",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0391",
+        "name": "Shri. Michael Lobo",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 45.09,
+        "total_wins": 3,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0743",
+        "name": "Marcelino Francisco Gonsalves",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 12.33,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0744",
+        "name": "Sudesh Suresh Mayekar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 8.59,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0745",
+        "name": "Anthony Menezes",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 8.21,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "OTH": {
+        "candidate_id": "CAND_0746",
+        "name": "Roshan Luke Mathias",
+        "party": "OTH",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.72,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0747",
+        "name": "Ricardo D'Souza",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.3,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 7)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Calangute)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Calangute)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "9": {
+    "ac_no": 9,
+    "ac_name": "Porvorim",
+    "current_mla": "Shri. Rohan Khaunte",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0395",
+        "name": "Shri. Rohan Khaunte",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 55.16,
+        "total_wins": 3,
+        "role": "Incumbent MLA"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0748",
+        "name": "Sandeep Vazarkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 17.72,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0749",
+        "name": "Vikas Ramchandra Prabhudesai",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 16.93,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0750",
+        "name": "Ritesh Chodankar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 7.23,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Porvorim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Porvorim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "RGP": {
+        "candidate_id": null,
+        "name": "RGP Candidate (Porvorim)",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "10": {
+    "ac_no": 10,
+    "ac_name": "Aldona",
+    "current_mla": "Shri. Carlos Ferreira",
+    "current_party": "INC",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "INC": {
+        "candidate_id": "CAND_0752",
+        "name": "Shri. Carlos Ferreira",
+        "party": "INC",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "INC",
+        "share_2022": 41.43,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0753",
+        "name": "Glenn John Vijay Ambrose E Souza Ticlo",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 33.33,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0754",
+        "name": "Kiran Kandolkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 16.21,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0556",
+        "name": "Mahesh Vithu Satelkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.81,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "SHS": {
+        "candidate_id": "CAND_0755",
+        "name": "Govind Govenkar",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.56,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Aldona)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "RGP": {
+        "candidate_id": null,
+        "name": "RGP Candidate (Aldona)",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "11": {
+    "ac_no": 11,
+    "ac_name": "Panaji",
+    "current_mla": "Shri. Atanasio Monserrate",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0058",
+        "name": "Shri. Atanasio Monserrate",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 38.96,
+        "total_wins": 6,
+        "role": "Incumbent MLA"
+      },
+      "IND": {
+        "candidate_id": "CAND_0402",
+        "name": "Utpal Manohar Parrikar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 34.85,
+        "total_wins": 2,
+        "role": "2022 IND Runner-up (Parrikar Legacy / Local Civic Base)",
+        "dynasty_legacy": true,
+        "legacy_family": "Parrikar"
+      },
+      "INC": {
+        "candidate_id": "CAND_0658",
+        "name": "Elvis Gomes",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 18.23,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0558",
+        "name": "Valmiki Datta Naik",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.46,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0757",
+        "name": "Rajesh Vinayak Redkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.06,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Panaji)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "12": {
+    "ac_no": 12,
+    "ac_name": "Taleigao",
+    "current_mla": null,
+    "current_party": "VACANT",
+    "status": "VACANT_EXPIRED",
+    "vacancy_note": "The MLA, elected from 12-Taleigao constituency has passed away on 19th July 2026. Refer Bulletin No 272 for details",
+    "slots": {
+      "BJP": {
+        "candidate_id": null,
+        "name": "BJP Nominee (Open Seat \u2014 Late Smt. Jennifer Monserrate)",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "open_incumbent_seat": true,
+        "share_2022": 43.38,
+        "former_incumbent_share_2022": 43.38,
+        "total_wins": 0,
+        "role": "Open Seat (Deceased Incumbent Party)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0060",
+        "name": "Tony Alfredo Rodrigues",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 34.67,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0562",
+        "name": "Cecille Rodrigues",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 11.12,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0760",
+        "name": "Joseph Licio Roncon",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 7.05,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0761",
+        "name": "Adv. Pundalik Namdeo Raiker",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.23,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Taleigao)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "13": {
+    "ac_no": 13,
+    "ac_name": "St. Cruz",
+    "current_mla": "Shri. Rodolfo Fernandes",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0412",
+        "name": "Shri. Rodolfo Fernandes",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 38.97,
+        "total_wins": 1,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0765",
+        "name": "Amit Palekar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 18.06,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0766",
+        "name": "Ajay Tipu Kholkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 11.01,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0066",
+        "name": "Gonsalves Victor Benjamin",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.31,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (St. Cruz)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (St. Cruz)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (St. Cruz)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "14": {
+    "ac_no": 14,
+    "ac_name": "St. Andre",
+    "current_mla": "Shri. Viresh Borkar",
+    "current_party": "RGP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "RGP": {
+        "candidate_id": "CAND_0767",
+        "name": "Shri. Viresh Borkar",
+        "party": "RGP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "RGP",
+        "share_2022": 33.14,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0267",
+        "name": "Silveira Francisco",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 32.67,
+        "total_wins": 2,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0768",
+        "name": "Anthony Lino Fernandes",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 16.56,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0571",
+        "name": "Jagdish Umakant Bhobe",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 7.75,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0570",
+        "name": "Ramrao Surya Naik Wagh",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.89,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0573",
+        "name": "Rama Gurudas Kankonkar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.35,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (St. Andre)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "15": {
+    "ac_no": 15,
+    "ac_name": "Cumbarjua",
+    "current_mla": "Shri. Rajesh Faldessai",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0770",
+        "name": "Shri. Rajesh Faldessai",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 31.44,
+        "total_wins": 1,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0771",
+        "name": "Rohan Ranganath Harmalkar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 17.96,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0772",
+        "name": "Samil Audumber Volvaiker",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 14.26,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0773",
+        "name": "Chhagan Narayan Naik",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 11.33,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0774",
+        "name": "Gorakhanath Suresh Kerkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.74,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Cumbarjua)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Cumbarjua)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "16": {
+    "ac_no": 16,
+    "ac_name": "Maem",
+    "current_mla": "Shri. Premendra Shet",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0776",
+        "name": "Shri. Premendra Shet",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 30.89,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "GFP": {
+        "candidate_id": "CAND_0583",
+        "name": "Santosh Kumar Sawant",
+        "party": "GFP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 18.59,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0777",
+        "name": "Shrikrishna Ravindra Parab",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 15.59,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0275",
+        "name": "Zantye Pravin",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 13.43,
+        "total_wins": 1,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0276",
+        "name": "Pilgaonkar Milind Tulshidas",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.09,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0778",
+        "name": "Rajesh Tulshidas Kalangutkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 8.18,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Maem)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Maem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "17": {
+    "ac_no": 17,
+    "ac_name": "Sanquelim",
+    "current_mla": "Shri. Pramod Sawant",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0358",
+        "name": "Shri. Pramod Sawant",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 47.73,
+        "total_wins": 3,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0589",
+        "name": "Dharmesh Saglani",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 45.13,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0781",
+        "name": "Sujay Gauns",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.89,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0782",
+        "name": "Mahadev Yeshwant Khandekar",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.44,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Sanquelim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "AAP": {
+        "candidate_id": null,
+        "name": "AAP Candidate (Sanquelim)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Sanquelim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "18": {
+    "ac_no": 18,
+    "ac_name": "Poriem",
+    "current_mla": "Smt. Deviya Rane",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0790",
+        "name": "Smt. Deviya Rane",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 60.92,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0425",
+        "name": "Vishwajit Krishnarao Rane",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 13.24,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0791",
+        "name": "Sameer Satarkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 12.01,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0792",
+        "name": "Ganpat Gaonkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.13,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0793",
+        "name": "Ranjit Jayasingrao Rane",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.09,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Poriem)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Poriem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "19": {
+    "ac_no": 19,
+    "ac_name": "Valpoi",
+    "current_mla": "Shri. Vishwajit Rane",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0280",
+        "name": "Shri. Vishwajit Rane",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 53.62,
+        "total_wins": 4,
+        "role": "Incumbent MLA"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0717",
+        "name": "Tukaram Bharat Parab",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 23.64,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0426",
+        "name": "Satyavijay Subrai Naik",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.64,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0796",
+        "name": "Manisha Shenvi Usgaonkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 7.79,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "OTH": {
+        "candidate_id": "CAND_0797",
+        "name": "Sudesh Madhukar Parab",
+        "party": "OTH",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.31,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0798",
+        "name": "Vishvesh Prabhu",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.28,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Valpoi)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Valpoi)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "20": {
+    "ac_no": 20,
+    "ac_name": "Priol",
+    "current_mla": "Shri. Govind Gaude",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0296",
+        "name": "Shri. Govind Gaude",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 39.26,
+        "total_wins": 2,
+        "role": "Incumbent MLA"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0283",
+        "name": "Pandurang Alias Deepak Madhav Dhavalikar",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 38.5,
+        "total_wins": 2,
+        "role": "2022 Runner-up"
+      },
+      "IND": {
+        "candidate_id": "CAND_0800",
+        "name": "Sandeep Nigalye",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.61,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0801",
+        "name": "Vishvesh Naik",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 8.97,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0802",
+        "name": "Dinesh Shiva Zalmi",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.08,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": null,
+        "name": "AAP Candidate (Priol)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Priol)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "21": {
+    "ac_no": 21,
+    "ac_name": "Ponda",
+    "current_mla": null,
+    "current_party": "VACANT",
+    "status": "VACANT_EXPIRED",
+    "vacancy_note": "The MLA, elected from 21-Ponda constituency has passed away on 15th October 2025. Refer Bulletin No 236 for details",
+    "slots": {
+      "BJP": {
+        "candidate_id": null,
+        "name": "BJP Nominee (Open Seat \u2014 Late Shri. Ravi Naik)",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "open_incumbent_seat": true,
+        "share_2022": 29.12,
+        "former_incumbent_share_2022": 29.12,
+        "total_wins": 0,
+        "role": "Open Seat (Deceased Incumbent Party)"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0559",
+        "name": "Ketan Kirtikumar Prabhu Bhatikar",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 28.82,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0806",
+        "name": "Rajesh Verenkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 26.51,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0807",
+        "name": "Sanish Tilve",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.86,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0292",
+        "name": "Sandeep Sinai Khandeparkar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.79,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0808",
+        "name": "Surel Tilve",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.4,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Ponda)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "22": {
+    "ac_no": 22,
+    "ac_name": "Siroda",
+    "current_mla": "Shri. Subhash Shirodkar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0108",
+        "name": "Shri. Subhash Shirodkar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 33.18,
+        "total_wins": 4,
+        "role": "Incumbent MLA"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0294",
+        "name": "Mahadev Narayan Naik",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 24.5,
+        "total_wins": 2,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0810",
+        "name": "Shailesh Naik",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 20.22,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0811",
+        "name": "Sanket Naik Mule",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.57,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0812",
+        "name": "Tukaram Borkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 7.8,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "NCP": {
+        "candidate_id": "CAND_0813",
+        "name": "Subhash Prabhudesai",
+        "party": "NCP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.3,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Siroda)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Siroda)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "23": {
+    "ac_no": 23,
+    "ac_name": "Marcaim",
+    "current_mla": "Shri. Ramkrishna alias Sudin Dhavalikar",
+    "current_party": "MGP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "MGP": {
+        "candidate_id": "CAND_0111",
+        "name": "Shri. Ramkrishna alias Sudin Dhavalikar",
+        "party": "MGP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "MGP",
+        "share_2022": 58.86,
+        "total_wins": 5,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0816",
+        "name": "Sudesh Bhingi",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 16.86,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0817",
+        "name": "Premanand Gaude",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 14.7,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0291",
+        "name": "Mamledar Lavoo",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.59,
+        "total_wins": 1,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0818",
+        "name": "Umesh Tendolkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.77,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Marcaim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Marcaim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "24": {
+    "ac_no": 24,
+    "ac_name": "Mormugao",
+    "current_mla": "Shri. Sankalp Amonkar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0441",
+        "name": "Shri. Sankalp Amonkar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 53.68,
+        "total_wins": 1,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Mormugao)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Mormugao)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "AAP": {
+        "candidate_id": null,
+        "name": "AAP Candidate (Mormugao)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Mormugao)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "RGP": {
+        "candidate_id": null,
+        "name": "RGP Candidate (Mormugao)",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "25": {
+    "ac_no": 25,
+    "ac_name": "Vasco-Da-Gama",
+    "current_mla": "Shri. Krishna Salkar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0614",
+        "name": "Shri. Krishna Salkar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 51.43,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0446",
+        "name": "Jose Luis Carlos Almeida",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 37.09,
+        "total_wins": 2,
+        "role": "2022 Runner-up"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0616",
+        "name": "Saifula Khan",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.37,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0827",
+        "name": "Andre Sebastiao Viegas",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.34,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0828",
+        "name": "Sunil Loran",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.07,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Vasco-Da-Gama)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Vasco-Da-Gama)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "26": {
+    "ac_no": 26,
+    "ac_name": "Dabolim",
+    "current_mla": "Shri. Mauvin Godinho",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0129",
+        "name": "Shri. Mauvin Godinho",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 40.51,
+        "total_wins": 4,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0832",
+        "name": "Captain Viriato Hipolito Mendonca Fernandes",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 32.14,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0456",
+        "name": "Premanand Nanoskar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 13.51,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0833",
+        "name": "Gajanan Borkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.02,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "NCP": {
+        "candidate_id": "CAND_0615",
+        "name": "Jose Filipe De Sousa",
+        "party": "NCP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.53,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Dabolim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Dabolim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "27": {
+    "ac_no": 27,
+    "ac_name": "Cortalim",
+    "current_mla": "Shri. Antonio Vas",
+    "current_party": "IND",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "IND": {
+        "candidate_id": "CAND_0628",
+        "name": "Shri. Antonio Vas",
+        "party": "IND",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "IND",
+        "share_2022": 23.08,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0630",
+        "name": "Olencio Simoes",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 18.16,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0629",
+        "name": "Gilbert Mariano Rodrigues",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 13.57,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0836",
+        "name": "Teotonio Inacio Santana Costa",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 10.37,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0837",
+        "name": "Narayan Naik",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 10.0,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0517",
+        "name": "Alina Saldanha",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.66,
+        "total_wins": 2,
+        "role": "2022 Contender (Rank 7)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Cortalim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "28": {
+    "ac_no": 28,
+    "ac_name": "Nuvem",
+    "current_mla": "Shri. Aleixo Sequeira",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0463",
+        "name": "Shri. Aleixo Sequeira",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 40.09,
+        "total_wins": 1,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0840",
+        "name": "Arvind D'Costa",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 19.93,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "IND": {
+        "candidate_id": "CAND_0635",
+        "name": "Wilfred D Sa",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 13.58,
+        "total_wins": 1,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "NCP": {
+        "candidate_id": "CAND_0209",
+        "name": "Francisco Xavier Pacheco (Mickky)",
+        "party": "NCP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.5,
+        "total_wins": 3,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0841",
+        "name": "Jose R Cabral (Raju)",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 7.88,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0636",
+        "name": "Dr. Mariano Godinho",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.6,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Nuvem)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Nuvem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "29": {
+    "ac_no": 29,
+    "ac_name": "Curtorim",
+    "current_mla": "Shri. Aleixo Lourenco",
+    "current_party": "IND",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "IND": {
+        "candidate_id": "CAND_0317",
+        "name": "Shri. Aleixo Lourenco",
+        "party": "IND",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "IND",
+        "share_2022": 40.12,
+        "total_wins": 4,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0843",
+        "name": "Moreno Rebelo",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 17.49,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0844",
+        "name": "Rubert Pereira",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 15.58,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0845",
+        "name": "Domingo Gaunkar (Domnic)",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 12.51,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0846",
+        "name": "Anthony Barbosa",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 10.68,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0847",
+        "name": "Anthony Alberto Peixoto",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.58,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Curtorim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "30": {
+    "ac_no": 30,
+    "ac_name": "Fatorda",
+    "current_mla": "Shri. Vijai Sardesai",
+    "current_party": "GFP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "GFP": {
+        "candidate_id": "CAND_0472",
+        "name": "Shri. Vijai Sardesai",
+        "party": "GFP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "GFP",
+        "share_2022": 45.81,
+        "total_wins": 3,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0641",
+        "name": "Damu G. Naik",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 39.49,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0849",
+        "name": "Adv. Valerie Fernandes",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.44,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0850",
+        "name": "Sandesh Teleikar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.35,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0851",
+        "name": "Seoula Vas",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.63,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Fatorda)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Fatorda)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Fatorda)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "31": {
+    "ac_no": 31,
+    "ac_name": "Margao",
+    "current_mla": "Shri. Digambar Kamat",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0324",
+        "name": "Shri. Digambar Kamat",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": true,
+        "prev_party_2022": "INC",
+        "share_2022": 60.42,
+        "total_wins": 3,
+        "role": "Incumbent MLA (2022 Defector)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0854",
+        "name": "Lincoln Anthony Vaz",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.18,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0855",
+        "name": "Mahesh Amonkar",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.08,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0856",
+        "name": "Shashiraj Subha Naik Shirodkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.19,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "INC": {
+        "candidate_id": null,
+        "name": "INC Candidate (Margao)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Margao)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Margao)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "32": {
+    "ac_no": 32,
+    "ac_name": "Benaulim",
+    "current_mla": "Shri. Venzy Viegas",
+    "current_party": "AAP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "AAP": {
+        "candidate_id": "CAND_0857",
+        "name": "Shri. Venzy Viegas",
+        "party": "AAP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "AAP",
+        "share_2022": 30.36,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0330",
+        "name": "Alemao Churchill",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 24.34,
+        "total_wins": 2,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0858",
+        "name": "Antonio Feliciano Dias (Tony)",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 22.25,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0859",
+        "name": "Desmond Fernandes",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 18.25,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0860",
+        "name": "Damodar (Samir) Bandodkar",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.03,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Benaulim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Benaulim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "33": {
+    "ac_no": 33,
+    "ac_name": "Navelim",
+    "current_mla": "Shri. Ulhas Tuenkar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0861",
+        "name": "Shri. Ulhas Tuenkar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 24.23,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0483",
+        "name": "Valanka Natasha Alemao",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 22.21,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0488",
+        "name": "Avertano Furtado",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 17.84,
+        "total_wins": 1,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "NCP": {
+        "candidate_id": "CAND_0862",
+        "name": "Mohammad Rehan Mujawar",
+        "party": "NCP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 12.29,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0863",
+        "name": "Pratima Betsy Coutinho",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 10.91,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0864",
+        "name": "Bento Da Silva",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.78,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Navelim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Navelim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "34": {
+    "ac_no": 34,
+    "ac_name": "Cuncolim",
+    "current_mla": "Shri. Yuri Alemao",
+    "current_party": "INC",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "INC": {
+        "candidate_id": "CAND_0509",
+        "name": "Shri. Yuri Alemao",
+        "party": "INC",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "INC",
+        "share_2022": 42.7,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0657",
+        "name": "Clafasio Dias",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 28.71,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0868",
+        "name": "Wilson Peter Cardozo",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 10.52,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "IND": {
+        "candidate_id": "CAND_0869",
+        "name": "Santosh S. Fal Dessai",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.74,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0332",
+        "name": "Fernandes Jorson Piedade",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.55,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0870",
+        "name": "Prashant Naik",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.92,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Cuncolim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "35": {
+    "ac_no": 35,
+    "ac_name": "Velim",
+    "current_mla": "Shri. Cruz Silva",
+    "current_party": "AAP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "AAP": {
+        "candidate_id": "CAND_0660",
+        "name": "Shri. Cruz Silva",
+        "party": "AAP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "AAP",
+        "share_2022": 23.04,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0873",
+        "name": "D'Silva Savio",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 22.32,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0336",
+        "name": "Silva Benjamin",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 17.67,
+        "total_wins": 1,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0874",
+        "name": "Dagley Fernandes",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 15.62,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "NCP": {
+        "candidate_id": "CAND_0165",
+        "name": "Rodrigues Filipe Nery",
+        "party": "NCP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 14.62,
+        "total_wins": 3,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0875",
+        "name": "Savio Rodrigues",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.69,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Velim)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Velim)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "36": {
+    "ac_no": 36,
+    "ac_name": "Quepem",
+    "current_mla": "Shri. Altone D\u2019Costa",
+    "current_party": "INC",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "INC": {
+        "candidate_id": "CAND_0876",
+        "name": "Shri. Altone D\u2019Costa",
+        "party": "INC",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "INC",
+        "share_2022": 52.51,
+        "total_wins": 1,
+        "role": "Incumbent MLA"
+      },
+      "BJP": {
+        "candidate_id": "CAND_0670",
+        "name": "Chandrakant (Babu) Kavlekar",
+        "party": "BJP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 39.9,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0877",
+        "name": "Vishal Gauns Dessai",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 4.01,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0338",
+        "name": "Pereira Raul",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.1,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Quepem)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Quepem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "37": {
+    "ac_no": 37,
+    "ac_name": "Curchorem",
+    "current_mla": "Shri. Nilesh Cabral",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0502",
+        "name": "Shri. Nilesh Cabral",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 43.77,
+        "total_wins": 3,
+        "role": "Incumbent MLA"
+      },
+      "INC": {
+        "candidate_id": "CAND_0881",
+        "name": "Amit Patkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 40.82,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0882",
+        "name": "Aditya Raut Dessai",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 9.23,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0883",
+        "name": "Gabriel Fernandes",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.64,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0884",
+        "name": "Vithoba Prabhu Dessai",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.37,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "IND": {
+        "candidate_id": null,
+        "name": "IND Candidate (Curchorem)",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Curchorem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "38": {
+    "ac_no": 38,
+    "ac_name": "Sanvordem",
+    "current_mla": "Dr. Ganesh Gaunker",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0503",
+        "name": "Dr. Ganesh Gaunker",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 44.77,
+        "total_wins": 2,
+        "role": "Incumbent MLA"
+      },
+      "IND": {
+        "candidate_id": "CAND_0676",
+        "name": "Deepak Prabhu Pauskar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 25.21,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "MGP": {
+        "candidate_id": "CAND_0886",
+        "name": "Vinayak Gawas",
+        "party": "MGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 14.2,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0887",
+        "name": "Vipin Naik",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 8.05,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0888",
+        "name": "Anil Gaonkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.19,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "INC": {
+        "candidate_id": "CAND_0890",
+        "name": "Khemalo Sawant",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 1.44,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 7)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Sanvordem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "39": {
+    "ac_no": 39,
+    "ac_name": "Sanguem",
+    "current_mla": "Shri. Subhash Phal Dessai",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0508",
+        "name": "Shri. Subhash Phal Dessai",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 36.73,
+        "total_wins": 2,
+        "role": "Incumbent MLA"
+      },
+      "IND": {
+        "candidate_id": "CAND_0679",
+        "name": "Savitri Chandrakant Kavlekar",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 30.71,
+        "total_wins": 0,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0510",
+        "name": "Prasad Shashikant Gaonkar",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 19.55,
+        "total_wins": 1,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0891",
+        "name": "Sunil Bombi Gaonkar",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 6.32,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 4)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0892",
+        "name": "Abhijit Dessai",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.76,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Sanguem)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  },
+  "40": {
+    "ac_no": 40,
+    "ac_name": "Canacona",
+    "current_mla": "Shri. Ramesh Tawadkar",
+    "current_party": "BJP",
+    "status": "ACTIVE",
+    "vacancy_note": null,
+    "slots": {
+      "BJP": {
+        "candidate_id": "CAND_0514",
+        "name": "Shri. Ramesh Tawadkar",
+        "party": "BJP",
+        "is_incumbent_mla": true,
+        "switched_since_2022": false,
+        "prev_party_2022": "BJP",
+        "share_2022": 31.11,
+        "total_wins": 2,
+        "role": "Incumbent MLA"
+      },
+      "IND": {
+        "candidate_id": "CAND_0515",
+        "name": "Isidore Aleixinho Fernandes",
+        "party": "IND",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 20.64,
+        "total_wins": 1,
+        "role": "2022 Runner-up"
+      },
+      "INC": {
+        "candidate_id": "CAND_0895",
+        "name": "Janardhan Bhandari",
+        "party": "INC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 18.37,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 3)"
+      },
+      "RGP": {
+        "candidate_id": "CAND_0896",
+        "name": "Prashant Suresh Pagi",
+        "party": "RGP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 5.49,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 5)"
+      },
+      "AITC": {
+        "candidate_id": "CAND_0897",
+        "name": "Mahadev Dessai",
+        "party": "AITC",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 3.66,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 6)"
+      },
+      "AAP": {
+        "candidate_id": "CAND_0898",
+        "name": "Anoop Balkrishna Kudtarkar",
+        "party": "AAP",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 2.87,
+        "total_wins": 0,
+        "role": "2022 Contender (Rank 7)"
+      },
+      "SHS": {
+        "candidate_id": null,
+        "name": "SHS Candidate (Canacona)",
+        "party": "SHS",
+        "is_incumbent_mla": false,
+        "switched_since_2022": false,
+        "share_2022": 0.0,
+        "total_wins": 0,
+        "role": "Standard Slate Candidate"
+      }
+    }
+  }
+}
