@@ -46,6 +46,7 @@
 
       <div class="header-actions">
         <a class="header-link" href="/explorer">Data explorer</a>
+        <a class="header-link" href="#forecast">2027 Model</a>
         <a class="button button-small" href="#constituencies">Find your AC <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -60,13 +61,12 @@
           <p class="eyebrow"><span class="eyebrow-line"></span> Goa, India · Public election dashboard</p>
           <h1>Every vote.<br />Every constituency.<br /><em>One clear view.</em></h1>
           <p class="hero-lede">
-            Meet the electorate behind the roll, trace how Goa has voted,
-            and explore the shape of the next assembly — in plain language,
-            with the numbers kept honest.
+            Explore Goa's 2026 electoral roll, past assembly results,
+            and next-election scenarios in one clear view.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="#constituencies">Find your constituency <span aria-hidden="true">→</span></a>
-            <a class="button quiet" href="#forecast">Try the scenario model</a>
+            <a class="button quiet" href="#forecast">2027 Prediction Lab</a>
           </div>
           <p class="hero-note" id="heroUpdated">Built from official election and electoral-roll data.</p>
         </div>
@@ -80,11 +80,14 @@
 
           <div class="mosaic-head">
             <span>One square, one constituency</span>
-            <span class="mosaic-caption">2022 winner</span>
+            <span class="head-actions">
+              <span class="mosaic-caption">2022 winner</span>
+              <button type="button" class="info-btn" aria-label="About the constituency mosaic" data-info="Shows all 40 assembly constituencies coloured by their 2022 winning party. Hover or tap a square for details, or click to jump to its profile.">?</button>
+            </span>
           </div>
           <div class="mosaic" id="heroMosaic" aria-label="Assembly constituencies coloured by their 2022 winning party"></div>
           <div class="mosaic-legend" id="mosaicLegend"></div>
-          <p class="panel-note">Hover or tap a square to see the constituency. Click to open its profile.</p>
+          <p class="panel-note">Hover or tap a square to preview. Click to open its profile.</p>
         </div>
       </div>
 
@@ -100,9 +103,8 @@
           <div class="section-head-grid">
             <h2>The people behind the roll.</h2>
             <p>
-              Goa's 2026 electoral roll is young in places, ageing in others,
-              and noticeably more female than male. These are the broad shapes
-              of who can vote — not who will.
+              Goa's 2026 roll covers 1.09 million electors across 40 constituencies.
+              These charts show who is registered to vote.
             </p>
           </div>
         </div>
@@ -114,14 +116,17 @@
                 <p class="card-kicker">Gender</p>
                 <h3>Who is on the roll?</h3>
               </div>
-              <span class="pill" id="femaleSharePill">—</span>
+              <span class="head-actions">
+                <span class="pill" id="femaleSharePill">—</span>
+                <button type="button" class="info-btn" aria-label="About gender and district chart" data-info="Gender split and electoral-district totals from the 2026 Final SIR roll. Unknown gender records are shown explicitly.">?</button>
+              </span>
             </div>
             <div class="donut-layout">
               <div class="donut-wrap" id="genderDonut"></div>
               <div class="donut-legend" id="genderLegend"></div>
             </div>
             <div class="district-bars" id="districtBars"></div>
-            <p class="chart-note">Electoral districts. “Kushavati” is the third electoral district used in the roll; it is not a revenue district.</p>
+            <p class="chart-note">Kushavati is an electoral-roll district only.</p>
           </article>
 
           <article class="card pyramid-card reveal">
@@ -130,14 +135,17 @@
                 <p class="card-kicker">Age &amp; gender</p>
                 <h3>An electorate in profile.</h3>
               </div>
-              <span class="pill">2026 roll</span>
+              <span class="head-actions">
+                <span class="pill">2026 roll</span>
+                <button type="button" class="info-btn" aria-label="About age pyramid" data-info="Age distribution of male and female electors across seven age bands in the 2026 Final SIR roll.">?</button>
+              </span>
             </div>
             <div class="pyramid-legend" aria-hidden="true">
               <span><i class="legend-dot male"></i> Male</span>
               <span><i class="legend-dot female"></i> Female</span>
             </div>
             <div class="age-pyramid" id="agePyramid"></div>
-            <p class="chart-note">Age bands from the 2026 roll. Third-gender and unknown-gender records are excluded from the pyramid; unknown ages are grouped separately.</p>
+            <p class="chart-note">Excludes third-gender, unknown-gender, and unknown-age records.</p>
           </article>
 
           <article class="card youth-card reveal">
@@ -146,7 +154,10 @@
                 <p class="card-kicker">Youth share</p>
                 <h3>Where the youngest voters live.</h3>
               </div>
-              <span class="pill" id="youthPill">—</span>
+              <span class="head-actions">
+                <span class="pill" id="youthPill">—</span>
+                <button type="button" class="info-btn" aria-label="About youth share grid" data-info="Share of registered electors aged 18–25 in each assembly constituency, ranked from highest to lowest.">?</button>
+              </span>
             </div>
             <div class="tile-grid youth-grid" id="youthGrid" aria-label="Share of electors aged 18 to 25 in each assembly constituency"></div>
             <div class="scale-legend" id="youthScaleLegend">
@@ -154,7 +165,7 @@
               <div class="scale-bar" aria-hidden="true"></div>
               <span>Higher share</span>
             </div>
-            <p class="chart-note">Share of each constituency's electors aged 18–25. Tap a tile to open the constituency profile.</p>
+            <p class="chart-note">Share aged 18–25 by constituency. Tap a square to open its profile.</p>
           </article>
 
           <aside class="insight-card reveal" id="electorateInsight">
@@ -174,9 +185,8 @@
           <div class="section-head-grid">
             <h2>A state that turns out.</h2>
             <p>
-              Goa has consistently recorded turnout above the national average.
-              The party story is more restless: governments change, margins
-              tighten, and new players keep appearing.
+              Goa records high turnout and tight races. Trace seats, vote shares,
+              and margins across assembly elections from 2002 to 2022.
             </p>
           </div>
         </div>
@@ -188,11 +198,14 @@
                 <p class="card-kicker">Seats won</p>
                 <h3>Who formed the assembly?</h3>
               </div>
-              <span class="pill">2007–2022</span>
+              <span class="head-actions">
+                <span class="pill">2002–2022</span>
+                <button type="button" class="info-btn" aria-label="About seats won chart" data-info="Total seats won by each party in Goa Assembly general elections (2002–2022). 2002 and 2007 used pre-delimitation boundaries.">?</button>
+              </span>
             </div>
-            <div class="seat-chart" id="seatChart" aria-label="Stacked bars of assembly seats won by party, 2007 to 2022"></div>
+            <div class="seat-chart" id="seatChart" aria-label="Stacked bars of assembly seats won by party, 2002 to 2022"></div>
             <div class="party-legend" id="seatLegend"></div>
-            <p class="chart-note">2007 used pre-delimitation boundaries; the 2012–2022 bars are directly comparable. The dashed line marks the 21-seat majority threshold.</p>
+            <p class="chart-note">*2002 and 2007 used pre-delimitation boundaries. Dashed line marks the 21-seat majority.</p>
           </article>
 
           <article class="card chart-card reveal">
@@ -201,11 +214,14 @@
                 <p class="card-kicker">Vote share</p>
                 <h3>The long swing.</h3>
               </div>
-              <span class="pill">Assembly elections</span>
+              <span class="head-actions">
+                <span class="pill">2002–2022</span>
+                <button type="button" class="info-btn" aria-label="About vote share chart" data-info="Statewide share of valid votes won by each party across general assembly elections from 2002 to 2022.">?</button>
+              </span>
             </div>
             <div class="line-chart-wrap" id="voteShareChart" aria-label="Line chart of party vote shares in Goa assembly elections"></div>
             <div class="party-legend interactive" id="voteShareLegend"></div>
-            <p class="chart-note">Share of votes won by each party/group. Click a legend label to isolate a line.</p>
+            <p class="chart-note">Click a legend item to toggle a party line.</p>
           </article>
 
           <article class="card chart-card chart-card-wide reveal">
@@ -214,7 +230,10 @@
                 <p class="card-kicker">Turnout</p>
                 <h3>Not every constituency votes alike.</h3>
               </div>
-              <span class="pill">2012–2022</span>
+              <span class="head-actions">
+                <span class="pill">2002–2022</span>
+                <button type="button" class="info-btn" aria-label="About turnout heatmap" data-info="Voter turnout percentage across constituencies from 2002 to 2022 (2002 and 2007 matched by constituency name). Grey cells mark seats created in the 2008 delimitation.">?</button>
+              </span>
             </div>
             <div class="heatmap-wrap" id="turnoutHeatmap" aria-label="Heatmap of turnout by assembly constituency and election year"></div>
             <div class="scale-legend heatmap-legend" id="turnoutLegend">
@@ -222,7 +241,7 @@
               <div class="scale-bar" aria-hidden="true"></div>
               <span>Higher turnout</span>
             </div>
-            <p class="chart-note">Each column is an assembly constituency, numbered 1–40. Hover a cell for the constituency name and exact turnout. <span class="heatmap-swipe">Swipe sideways to see all 40.</span></p>
+            <p class="chart-note">Columns show ACs 1–40. Hover a cell for exact turnout. <span class="heatmap-swipe">Swipe to see all 40.</span></p>
           </article>
 
           <article class="card chart-card reveal">
@@ -231,10 +250,13 @@
                 <p class="card-kicker">Closest contests</p>
                 <h3>The margins that decided it.</h3>
               </div>
-              <span class="pill">2022</span>
+              <span class="head-actions">
+                <span class="pill">2022</span>
+                <button type="button" class="info-btn" aria-label="About closest contests" data-info="The eight 2022 assembly seats decided by the smallest percentage-point margin between winner and runner-up.">?</button>
+              </span>
             </div>
             <div class="closest-list" id="closestList"></div>
-            <p class="chart-note">The eight closest 2022 assembly contests by percentage margin.</p>
+            <p class="chart-note">Eight narrowest 2022 contests by vote-share margin.</p>
           </article>
         </div>
       </div>
@@ -247,8 +269,8 @@
           <div class="section-head-grid">
             <h2>Start with where you vote.</h2>
             <p>
-              Search any of Goa's 40 assembly constituencies to see its
-              electorate, recent winners, margins, turnout and party history.
+              Pick any of Goa's 40 assembly constituencies to view its electorate,
+              past winners, margins, and 2027 prediction &amp; strategy infosheet.
             </p>
           </div>
         </div>
@@ -285,24 +307,25 @@
       <div class="forecast-glow forecast-glow-two" aria-hidden="true"></div>
       <div class="shell">
         <div class="section-head section-head-light reveal">
-          <p class="section-kicker"><span>04</span> Next election lab</p>
+          <p class="section-kicker"><span>04</span> 2027 Prediction Lab</p>
           <div class="section-head-grid">
-            <h2>What could the next assembly look like?</h2>
+            <h2>What could the 2027 assembly look like?</h2>
             <p>
-              This is a transparent scenario model, not a prediction.
-              It starts from recent vote shares, adds historical variation,
-              and shows how seats move when the state swings.
+              An ML-calibrated + hierarchical Monte Carlo model decomposing MP-level
+              party loyalty from MLA-level local connections across all 40 seats.
             </p>
           </div>
         </div>
 
         <div class="forecast-top-grid">
           <article class="forecast-console reveal">
-            <div class="forecast-badge">Illustrative scenario · not an official forecast</div>
+            <div class="console-top">
+              <div class="forecast-badge">ML + 20,000 Monte Carlo runs</div>
+              <button type="button" class="info-btn info-btn-dark" aria-label="About swing simulator" data-info="Starts from our backtested ML baseline (2002–2022 Assembly, 2024 LS segments, 2025 Zilla Panchayat, 2026 official MLA party status, MyNeta affidavits, and 2027 Draft Roll demographics), then simulates uniform swings and coalitions.">?</button>
+            </div>
             <h3>Move the swing. Watch the seats shift.</h3>
             <p class="forecast-console-lede">
-              The slider transfers vote share between the two largest national
-              parties, with all other parties held at their modelled baseline.
+              Shifts vote share between INC and BJP while holding other parties at baseline.
             </p>
 
             <div class="swing-control">
@@ -321,8 +344,17 @@
               <button type="button" class="preset" data-swing="5">BJP +5</button>
             </div>
 
+            <div class="alliance-row" aria-label="Coalition toggles">
+              <span class="alliance-label">Alliance:</span>
+              <button type="button" class="alliance-btn is-active" data-alliance="none">None</button>
+              <button type="button" class="alliance-btn" data-alliance="BJP+MGP">BJP + MGP</button>
+              <button type="button" class="alliance-btn" data-alliance="INC+GFP">INC + GFP</button>
+              <button type="button" class="alliance-btn" data-alliance="INC+AAP">INC + AAP</button>
+              <button type="button" class="alliance-btn" data-alliance="INC+RGP">INC + RGP</button>
+            </div>
+
             <div class="seat-cards" id="swingSeats" aria-live="polite"></div>
-            <p class="forecast-footnote">Seat totals are rounded scenarios from the model baseline. The majority mark is 21 of 40 seats.</p>
+            <p class="forecast-footnote">Baseline model seat counts. Majority is 21 of 40 seats.</p>
           </article>
 
           <article class="forecast-chart-card reveal">
@@ -331,10 +363,13 @@
                 <p class="card-kicker">Swing curve</p>
                 <h3>Seats across the range</h3>
               </div>
-              <span class="pill pill-dark">majority 21</span>
+              <span class="head-actions">
+                <span class="pill pill-dark">majority 21</span>
+                <button type="button" class="info-btn info-btn-dark" aria-label="About swing curve" data-info="Deterministic seat totals for INC and BJP across −10 to +10 percentage-point uniform swings from the baseline.">?</button>
+              </span>
             </div>
             <div class="swing-curve" id="swingCurve" aria-label="Line chart of BJP and INC seats across a uniform swing"></div>
-            <p class="chart-note chart-note-dark">The vertical marker follows the slider. The curve is deterministic; the range chart below adds uncertainty.</p>
+            <p class="chart-note chart-note-dark">Vertical line tracks the slider.</p>
           </article>
         </div>
 
@@ -345,11 +380,14 @@
                 <p class="card-kicker">Uncertainty</p>
                 <h3>Monte Carlo seat ranges</h3>
               </div>
-              <span class="pill pill-dark">20,000 runs</span>
+              <span class="head-actions">
+                <span class="pill pill-dark">20,000 runs</span>
+                <button type="button" class="info-btn info-btn-dark" aria-label="About Monte Carlo seat ranges" data-info="Think of this as running the election 20,000 times with different voter moods. Each run starts from our multi-tier baseline (2002–2022 Assembly, 2015–2025 ZP, 2009 LS, and local leader matches) and adds random state and seat-level swings based on past volatility. Each bar shows where 80% of outcomes land (10th to 90th percentile), and the dot shows the middle (median) result.">?</button>
+              </span>
             </div>
             <div class="seat-range-chart" id="seatRangeChart" aria-label="Ranges of seats won by party across 20,000 simulations"></div>
             <div class="forecast-stats" id="forecastStats"></div>
-            <p class="chart-note chart-note-dark">Bars show the 10th–90th percentile seat range; the dot is the median. The model adds a shared state swing plus constituency-level variation.</p>
+            <p class="chart-note chart-note-dark">Bars show the 10th–90th percentile range; dots show the median.</p>
           </article>
 
           <article class="forecast-card reveal">
@@ -358,16 +396,19 @@
                 <p class="card-kicker">Starting position</p>
                 <h3>Who is ahead where?</h3>
               </div>
-              <span class="pill pill-dark">model baseline</span>
+              <span class="head-actions">
+                <span class="pill pill-dark">model baseline</span>
+                <button type="button" class="info-btn info-btn-dark" aria-label="About baseline win grid" data-info="Shows the leading party and its simulated win probability in each constituency across 20,000 model runs. Tap a square to open its profile.">?</button>
+              </span>
             </div>
             <div class="win-grid" id="winGrid" aria-label="Constituency-level favourite party under the model baseline"></div>
             <div class="mosaic-legend mosaic-legend-dark" id="winLegend"></div>
-            <p class="chart-note chart-note-dark">Each square is a constituency. Colour shows the model's favourite; the number is that party's win probability. Tap to open the profile.</p>
+            <p class="chart-note chart-note-dark">Square colour shows the baseline favourite; percentage shows win probability.</p>
           </article>
         </div>
 
         <div class="method-note method-note-dark reveal" id="forecastMethod">
-          <strong>How the scenario works.</strong> Baseline vote share is 35% of 2017 plus 65% of 2022, normalised in every constituency. The simulation adds a shared state swing and local variation, then picks the winner in each of 20,000 runs. It does not know the candidate lists, alliances, campaign events, or opinion polls. Read it as a way to explore possibility, not a claim about the result.
+          <strong>How the 2027 model works.</strong> Trained on 2002–2022 Assembly, 2009 &amp; 2024 Lok Sabha AC segments, 2015–2025 Zilla Panchayat, 2012/2017 Form 20 booths, 2026 Vidhan Sabha sitting MLA party status (including post-2022 switches &amp; vacancies), MyNeta candidate affidavits, and 2026–2027 Draft Roll demographics. Tap any constituency square above to open its 2027 Prediction Infosheet &amp; Party Lens.
         </div>
       </div>
     </section>
@@ -379,9 +420,9 @@
             <p class="section-kicker"><span>05</span> Method &amp; privacy</p>
             <h2>Built on official data.<br /><em>Clear about its limits.</em></h2>
             <p class="method-lede">
-              The atlas brings together the 2026 electoral roll and official
-              ECI assembly results into one public view. Every number here is
-              an aggregate. Individual voter records stay private.
+              This atlas combines the 2026 electoral roll with official ECI
+              assembly results from 2002–2022. Every number is an aggregate;
+              individual voter records stay private.
             </p>
             <div class="privacy-callout">
               <span class="privacy-icon" aria-hidden="true">
@@ -389,7 +430,7 @@
               </span>
               <div>
                 <strong>No voter-level data on this page.</strong>
-                <p>No names, EPIC numbers, house numbers, household links, or individual voter records are exposed. The protected explorer remains separate.</p>
+                <p>No names, EPIC numbers, house numbers, or individual records are exposed. The protected explorer stays separate.</p>
               </div>
             </div>
           </div>
@@ -402,13 +443,13 @@
             </article>
             <article class="method-card reveal">
               <span class="method-number">02</span>
-              <h3>What the forecast can and cannot do</h3>
-              <p>It can show how seat totals respond to a uniform swing. It cannot know candidates, alliances, local campaign effects, or polling day. Treat every seat range as a scenario.</p>
+              <h3>Scenario limits</h3>
+              <p>Shows how seats respond to uniform swing and historical variance. Does not model candidates, alliances, or campaigns.</p>
             </article>
             <article class="method-card reveal">
               <span class="method-number">03</span>
               <h3>Boundaries &amp; coverage</h3>
-              <p>Assembly results cover 2007–2022. The 2007 election used pre-delimitation boundaries, so constituency comparisons and the forecast use 2012, 2017 and 2022. Turnout excludes 2007 from the heatmap for the same reason.</p>
+              <p>Assembly results span 2002–2022. Because 2002 and 2007 used pre-delimitation boundaries, they are matched by constituency name where continuous, while 4 seats created in 2008 start at 2012.</p>
             </article>
             <article class="method-card reveal">
               <span class="method-number">04</span>
@@ -453,7 +494,6 @@
     <span>Please refresh the page or try again shortly.</span>
   </div>
 
-  <script src="/home/assets/config.js"></script>
   <script src="/home/assets/app.js"></script>
 </body>
 </html>

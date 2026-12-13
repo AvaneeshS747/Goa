@@ -1,11 +1,14 @@
-const APP_CONFIG = window.__GOA_CONFIG__ || {};
-const DATA_URL = APP_CONFIG.HOMEPAGE_DATA_URL || "/home/assets/data.json";
+const DATA_URL = "/home/assets/data.json";
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 const state = {
   data: null,
   selectedAc: null,
+  acTab: "history",
+  viewerParty: "BJP",
+  whatIfDeltas: {},
   swing: 0,
+  alliance: "none",
   hiddenVoteParties: new Set(),
 };
 
@@ -109,8 +112,60 @@ function moveTooltip(event) {
   tooltipEl.style.top = `${top}px`;
 }
 
+function showInfoPopover(btn) {
+  if (!tooltipEl) return;
+  const text = btn.getAttribute("data-info") || "";
+  document.querySelectorAll(".info-btn[aria-expanded='true']").forEach((other) => {
+    if (other !== btn) other.setAttribute("aria-expanded", "false");
+  });
+  tooltipEl.innerHTML = tooltipHtml(esc(text));
+  tooltipEl.classList.add("is-visible", "is-info");
+  const rect = btn.getBoundingClientRect();
+  const tipRect = tooltipEl.getBoundingClientRect();
+  const pad = 12;
+  const left = Math.min(window.innerWidth - tipRect.width - pad, Math.max(pad, rect.right - tipRect.width));
+  const top = rect.bottom + 8 + tipRect.height > window.innerHeight - pad
+    ? Math.max(pad, rect.top - tipRect.height - 8)
+    : rect.bottom + 8;
+  tooltipEl.style.left = `${left}px`;
+  tooltipEl.style.top = `${top}px`;
+}
+
 function hideTooltip() {
-  tooltipEl?.classList.remove("is-visible");
+  tooltipEl?.classList.remove("is-visible", "is-info");
+  document.querySelectorAll(".info-btn[aria-expanded='true']").forEach((btn) => {
+    btn.setAttribute("aria-expanded", "false");
+  });
+}
+
+function activateInfoButtons(root = document) {
+  root.querySelectorAll(".info-btn[data-info]").forEach((btn) => {
+    if (btn.dataset.infoReady === "1") return;
+    btn.dataset.infoReady = "1";
+    btn.setAttribute("aria-expanded", "false");
+    btn.addEventListener("pointerenter", (event) => {
+      if (event.pointerType === "mouse") showInfoPopover(btn);
+    });
+    btn.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "mouse" && btn.getAttribute("aria-expanded") !== "true") {
+        hideTooltip();
+      }
+    });
+    btn.addEventListener("focus", () => showInfoPopover(btn));
+    btn.addEventListener("blur", () => {
+      if (btn.getAttribute("aria-expanded") !== "true") hideTooltip();
+    });
+    btn.addEventListener("click", (event) => {
+      event.stopPropagation();
+      const isOpen = btn.getAttribute("aria-expanded") === "true";
+      if (isOpen) {
+        hideTooltip();
+      } else {
+        showInfoPopover(btn);
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
 }
 
 function activateTooltips(root = document) {
@@ -203,7 +258,7 @@ function renderAll() {
 function renderHero() {
   const { headline, meta, constituencies } = state.data;
   animateCount($("heroElectors"), headline.total_electors);
-  $("heroUpdated").textContent = `Last updated ${meta.last_updated_label} · public, aggregate-only data.`;
+  $("heroUpdated").textContent = `Updated ${meta.last_updated_label} · aggregate data only.`;
 
   const mosaic = $("heroMosaic");
   mosaic.replaceChildren();
@@ -283,7 +338,7 @@ function renderElectorate() {
   $("electorateInsight").innerHTML = `
     <p class="insight-kicker">A closer look</p>
     <h3>${esc(youngest.ac_name)} has the youngest electorate.</h3>
-    <p class="insight-body">${fmtPct(youngest.youth_share_pct)} of its electors are aged 18–25, compared with ${fmtPct(oldest.youth_share_pct)} in ${esc(oldest.ac_name)}. ${esc(largest.ac_name)} is the largest constituency with ${fmtInt(largest.electors)} electors. Women outnumber men on the roll by ${fmtInt(female - male)}.</p>
+    <p class="insight-body">${fmtPct(youngest.youth_share_pct)} of its electors are aged 18–25, compared with ${fmtPct(oldest.youth_share_pct)} in ${esc(oldest.ac_name)}. ${esc(largest.ac_name)} is the largest seat (${fmtInt(largest.electors)} electors), and women outnumber men by ${fmtInt(female - male)} statewide.</p>
     <a class="text-link" href="#constituencies">Explore constituencies <span aria-hidden="true">→</span></a>
   `;
   $("heroUpdated").setAttribute("title", meta.generated_at);
@@ -469,10 +524,11 @@ function renderSeatChart() {
         fill: partyColor(party),
         class: "svg-bar",
       });
+      const isPreDelim = yearData.year === 2002 || yearData.year === 2007;
       rect.setAttribute(
         "data-tip",
         tooltipHtml(
-          `<b>${yearData.year}${yearData.year === 2007 ? "*" : ""}</b><br><span class="tooltip-party"><i style="--dot:${partyColor(party)}"></i>${esc(partyLabel(party))}</span>${fmtInt(value)} seat${value === 1 ? "" : "s"}`
+          `<b>${yearData.year}${isPreDelim ? "*" : ""}</b><br><span class="tooltip-party"><i style="--dot:${partyColor(party)}"></i>${esc(partyLabel(party))}</span>${fmtInt(value)} seat${value === 1 ? "" : "s"}`
         )
       );
       svg.appendChild(rect);
@@ -485,7 +541,7 @@ function renderSeatChart() {
     });
 
     svgText(svg, x + barW / 2, y(0) + 20, String(yearData.year), "svg-axis-strong", "middle");
-    svgText(svg, x + barW / 2, y(0) + 34, yearData.year === 2007 ? "pre-delimitation" : "general", "svg-axis", "middle");
+    svgText(svg, x + barW / 2, y(0) + 34, yearData.year === 2002 || yearData.year === 2007 ? "pre-delimitation" : "general", "svg-axis", "middle");
   });
 
   const wrap = $("seatChart");
@@ -610,8 +666,9 @@ function renderTurnoutHeatmap() {
     rows.forEach((row) => {
       const value = row.values[yearIndex];
       if (value === null || value === undefined) {
+        const reason = year < 2008 ? "created in 2008 delimitation" : "no result";
         cells.push(`<div class="heatmap-cell" style="--cell:rgba(201,188,169,.22)" data-tip="${esc(
-          `<b>${esc(row.ac_name)}</b><br>${year}: no result`
+          `<b>${esc(row.ac_name)}</b><br>${year}: ${reason}`
         )}"></div>`);
         return;
       }
@@ -684,10 +741,11 @@ function renderConstituencies() {
   }
 }
 
-function selectAc(acNo, scroll = false) {
+function selectAc(acNo, scroll = false, tab = null) {
   const ac = state.data.constituencies.find((item) => item.ac_no === Number(acNo));
   if (!ac) return;
   state.selectedAc = ac.ac_no;
+  if (tab) state.acTab = tab;
   document.querySelectorAll(".ac-chip").forEach((chip) => {
     chip.classList.toggle("is-active", Number(chip.dataset.ac) === ac.ac_no);
     chip.setAttribute("aria-pressed", String(Number(chip.dataset.ac) === ac.ac_no));
@@ -698,47 +756,65 @@ function selectAc(acNo, scroll = false) {
   }
 }
 
+function getPredAc(acNo) {
+  return (state.data?.forecast?.acs || []).find((item) => item.ac_no === Number(acNo)) || null;
+}
+
+function recomputeAcWhatIf(predAc, deltas) {
+  const cands = predAc.candidates || {};
+  const parties = Object.keys(cands);
+  if (!parties.length) return null;
+  const adjusted = {};
+  let total = 0;
+  parties.forEach((p) => {
+    const base = Number(cands[p].share_p50 || 0);
+    const d = Number(deltas[p] || 0);
+    const val = Math.max(0.2, base + d);
+    adjusted[p] = val;
+    total += val;
+  });
+  const shares = {};
+  parties.forEach((p) => {
+    shares[p] = total > 0 ? (adjusted[p] / total) * 100 : 0;
+  });
+  const sorted = Object.entries(shares).sort((a, b) => b[1] - a[1]);
+  const leader = sorted[0]?.[0] || "BJP";
+  const runner = sorted[1]?.[0] || "INC";
+  const marginPts = (shares[leader] || 0) - (shares[runner] || 0);
+  // Logistic approximation calibrated to ~6.5 pt SD for instant interactive win probability
+  const expScores = {};
+  let expSum = 0;
+  parties.forEach((p) => {
+    const sc = Math.exp((shares[p] - shares[leader]) / 5.5);
+    expScores[p] = sc;
+    expSum += sc;
+  });
+  const probs = {};
+  parties.forEach((p) => {
+    probs[p] = expSum > 0 ? expScores[p] / expSum : 0;
+  });
+  return { shares, probs, leader, runner, marginPts };
+}
+
 function renderAcProfile(ac) {
-  const color = partyColor(ac.winner_party_2022);
+  const predAc = getPredAc(ac.ac_no);
+  const activeParty = state.acTab === "prediction" && predAc ? predAc.favorite : ac.winner_party_2022;
+  const color = partyColor(activeParty);
   const stats = [
     ["Electors", fmtInt(ac.electors), "2026 roll"],
     ["Polling parts", fmtInt(ac.booths), "in this AC"],
     ["Turnout · 2022", fmtPct(ac.turnout_pct_2022), "assembly election"],
     ["Margin · 2022", fmtInt(ac.margin_votes_2022), `${fmtPct(ac.margin_pct_2022, 2)} of votes`],
   ];
-  const historyRows = (ac.history || [])
-    .map(
-      (row) => `
-        <tr>
-          <td class="year-cell">${row.year}${row.subtype === "bye" ? '<span class="bye-tag">bye</span>' : ""}</td>
-          <td>
-            <span class="winner-cell" title="${esc(row.winner || "—")}">
-              <i style="--dot:${partyColor(row.winner_party)}"></i>
-              <span class="winner-name">${esc(row.winner || "—")}</span>
-            </span>
-            <span class="muted-cell">${esc(partyLabel(row.winner_party))}${row.runner_up_party ? ` · ${esc(partyLabel(row.runner_up_party))} second` : ""}</span>
-          </td>
-          <td class="margin-cell">${row.margin_pct !== null && row.margin_pct !== undefined ? fmtPct(row.margin_pct, 2) : "—"}</td>
-          <td class="muted-cell">${fmtPct(row.turnout_pct)}</td>
-        </tr>`
-    )
-    .join("");
-  const gender = ac.gender;
-  const genderTotal = Math.max(1, Object.values(gender).reduce((sum, value) => sum + value, 0));
-  const ageBars = Object.entries(ac.age_brackets)
-    .filter(([label]) => label !== "unknown")
-    .map(([label, value]) => {
-      const maxAge = Math.max(...Object.entries(ac.age_brackets).filter(([key]) => key !== "unknown").map(([, count]) => count), 1);
-      return `
-        <div class="age-bar-row">
-          <span>${esc(label)}</span>
-          <span class="age-bar-track"><span class="age-bar-fill" style="width:${(value / maxAge) * 100}%"></span></span>
-          <span class="age-bar-value">${fmtCompact(value)}</span>
-        </div>`;
-    })
-    .join("");
+  const tabsHtml = predAc
+    ? `
+      <div class="profile-tabs" role="tablist" aria-label="Constituency view mode">
+        <button type="button" class="profile-tab ${state.acTab === "history" ? "is-active" : ""}" data-ac-tab="history">Electorate &amp; History</button>
+        <button type="button" class="profile-tab ${state.acTab === "prediction" ? "is-active" : ""}" data-ac-tab="prediction">2027 Prediction Infosheet</button>
+      </div>`
+    : "";
 
-  $("acProfile").innerHTML = `
+  const topHtml = `
     <div class="profile-top" style="--profile-party:${color};--winner-party:${color}">
       <div class="profile-heading">
         <div>
@@ -749,54 +825,370 @@ function renderAcProfile(ac) {
         <div class="profile-winner">
           <span class="profile-winner-dot"></span>
           <div>
-            <strong>${esc(ac.winner_2022 || "—")}</strong>
-            <span>${esc(partyLabel(ac.winner_party_2022))} · 2022 winner</span>
+            <strong>${esc(state.acTab === "prediction" && predAc ? `${partyLabel(predAc.favorite)} (${fmtPct(predAc.favorite_prob * 100, 0)})` : ac.winner_2022 || "—")}</strong>
+            <span>${state.acTab === "prediction" && predAc ? `2027 ML favourite · ${esc(predAc.competitiveness)}` : `${esc(partyLabel(ac.winner_party_2022))} · 2022 winner`}</span>
           </div>
         </div>
       </div>
       <div class="profile-stats">
         ${stats.map(([label, value, sub]) => `<div class="profile-stat"><span>${label}</span><strong>${value}</strong><small>${sub}</small></div>`).join("")}
       </div>
-    </div>
-    <div class="profile-body">
-      <section class="profile-panel">
-        <h4>Recent elections</h4>
-        <table class="profile-table">
-          <thead><tr><th>Year</th><th>Winner</th><th>Margin</th><th>Turnout</th></tr></thead>
-          <tbody>${historyRows || `<tr><td colspan="4" class="muted-cell">No recent results.</td></tr>`}</tbody>
-        </table>
+      ${tabsHtml}
+    </div>`;
+
+  if (state.acTab === "prediction" && predAc) {
+    $("acProfile").innerHTML = topHtml + `<div id="acPredContainer"></div>`;
+    renderAcPredictionTab(ac, predAc);
+  } else {
+    const historyRows = (ac.history || [])
+      .map(
+        (row) => `
+          <tr>
+            <td class="year-cell">${row.year}${row.subtype === "bye" ? '<span class="bye-tag">bye</span>' : ""}${row.pre_delimitation ? '<span class="bye-tag">pre-delim</span>' : ""}</td>
+            <td>
+              <span class="winner-cell" title="${esc(row.winner || "—")}">
+                <i style="--dot:${partyColor(row.winner_party)}"></i>
+                <span class="winner-name">${esc(row.winner || "—")}</span>
+              </span>
+              <span class="muted-cell">${esc(partyLabel(row.winner_party))}${row.runner_up_party ? ` · ${esc(partyLabel(row.runner_up_party))} second` : ""}</span>
+            </td>
+            <td class="margin-cell">${row.margin_pct !== null && row.margin_pct !== undefined ? fmtPct(row.margin_pct, 2) : "—"}</td>
+            <td class="muted-cell">${fmtPct(row.turnout_pct)}</td>
+          </tr>`
+      )
+      .join("");
+    const gender = ac.gender;
+    const genderTotal = Math.max(1, Object.values(gender).reduce((sum, value) => sum + value, 0));
+    const ageBars = Object.entries(ac.age_brackets)
+      .filter(([label]) => label !== "unknown")
+      .map(([label, value]) => {
+        const maxAge = Math.max(...Object.entries(ac.age_brackets).filter(([key]) => key !== "unknown").map(([, count]) => count), 1);
+        return `
+          <div class="age-bar-row">
+            <span>${esc(label)}</span>
+            <span class="age-bar-track"><span class="age-bar-fill" style="width:${(value / maxAge) * 100}%"></span></span>
+            <span class="age-bar-value">${fmtCompact(value)}</span>
+          </div>`;
+      })
+      .join("");
+
+    $("acProfile").innerHTML = topHtml + `
+      <div class="profile-body">
+        <section class="profile-panel">
+          <div class="panel-head-inline">
+            <h4>Recent elections</h4>
+            <button type="button" class="info-btn" aria-label="About constituency elections table" data-info="General and bye-election results (2002–2022) for this constituency. 2002 and 2007 are matched by constituency name using pre-delimitation boundaries.">?</button>
+          </div>
+          <table class="profile-table">
+            <thead><tr><th>Year</th><th>Winner</th><th>Margin</th><th>Turnout</th></tr></thead>
+            <tbody>${historyRows || `<tr><td colspan="4" class="muted-cell">No recent results.</td></tr>`}</tbody>
+          </table>
+        </section>
+        <section class="profile-panel">
+          <div class="panel-head-inline">
+            <h4>Who lives here</h4>
+            <button type="button" class="info-btn" aria-label="About constituency demographics" data-info="Gender and age breakdown from the 2026 Final SIR roll, plus party vote shares in 2012, 2017, and 2022.">?</button>
+          </div>
+          <div class="profile-demo">
+            <div class="demo-block">
+              <h5>Gender</h5>
+              <div class="demo-bar">
+                <span style="--segment:#b74b35;width:${(gender.female / genderTotal) * 100}%"></span>
+                <span style="--segment:#2f7f8f;width:${(gender.male / genderTotal) * 100}%"></span>
+                <span style="--segment:#cabda8;width:${(gender.unknown / genderTotal) * 100}%"></span>
+                <span style="--segment:#c39a4b;width:${(gender.third / genderTotal) * 100}%"></span>
+              </div>
+              <div class="demo-legend">
+                <span><i style="--dot:#b74b35"></i>Female ${fmtPct((gender.female / genderTotal) * 100)}</span>
+                <span><i style="--dot:#2f7f8f"></i>Male ${fmtPct((gender.male / genderTotal) * 100)}</span>
+                <span><i style="--dot:#cabda8"></i>Unknown ${fmtPct((gender.unknown / genderTotal) * 100)}</span>
+              </div>
+            </div>
+            <div class="demo-block">
+              <h5>Age bands</h5>
+              <div class="age-bars">${ageBars}</div>
+            </div>
+            <div class="demo-block">
+              <div class="demo-head-inline">
+                <h5>Party vote-share history</h5>
+                <button type="button" class="info-btn" aria-label="About party vote-share history" data-info="Vote-share trend for the top parties in this constituency across general elections from 2002 to 2022 (seats created in 2008 start at 2012).">?</button>
+              </div>
+              <div class="profile-chart" id="acPartyChart"></div>
+              <div class="party-legend" id="acPartyLegend"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    `;
+    renderAcPartyChart(ac);
+  }
+
+  $("acProfile").querySelectorAll("[data-ac-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.acTab = btn.dataset.acTab;
+      renderAcProfile(ac);
+    });
+  });
+  activateInfoButtons($("acProfile"));
+}
+
+function renderAcPredictionTab(ac, predAc) {
+  const container = $("acPredContainer");
+  if (!container) return;
+  const acDeltas = state.whatIfDeltas[ac.ac_no] || {};
+  const hasDeltas = Object.values(acDeltas).some((v) => Math.abs(Number(v)) > 0.01);
+  const simLive = hasDeltas ? recomputeAcWhatIf(predAc, acDeltas) : null;
+
+  const lensParties = ["BJP", "INC", "MGP", "AAP", "GFP", "RGP", "SHS", "IND"];
+  const vp = lensParties.includes(state.viewerParty) ? state.viewerParty : "BJP";
+  const lens = (predAc.party_lenses || {})[vp] || Object.values(predAc.party_lenses || {})[0];
+  const cands = predAc.candidates || {};
+
+  const favParty = simLive ? simLive.leader : predAc.favorite;
+  const favProb = simLive ? simLive.probs[favParty] : predAc.favorite_prob;
+  const marginPts = simLive ? simLive.marginPts : predAc.proj_margin_pct;
+  const estPolled = predAc.est_votes_polled || 20000;
+  const marginVotes = Math.round((estPolled * marginPts) / 100);
+
+  const mlaStatus =
+    predAc.seat_status === "VACANT_EXPIRED"
+      ? "Vacant (By-poll / Open Seat)"
+      : `${predAc.current_mla || "—"} (${partyLabel(predAc.current_party)})`;
+
+  const sortedCands = Object.values(cands).sort((a, b) => {
+    const sa = simLive ? simLive.shares[a.party] : a.share_p50;
+    const sb = simLive ? simLive.shares[b.party] : b.share_p50;
+    return sb - sa;
+  });
+
+  const slateRowsHtml = sortedCands
+    .map((c) => {
+      const sh = simLive ? simLive.shares[c.party] : c.share_p50;
+      const pr = simLive ? simLive.probs[c.party] : c.win_prob;
+      const dec = c.decomposition || {};
+      const pPts = Number(dec.party_loyalty_pts || 0);
+      const lPts = Number(dec.local_connections_pts || 0);
+      return `
+        <tr>
+          <td>
+            <span class="winner-cell">
+              <i style="--dot:${partyColor(c.party)}"></i>
+              <strong>${esc(partyLabel(c.party))}</strong>
+            </span>
+            <span class="muted-cell">${esc(c.candidate_name)}</span>
+            <div class="decomp-mini">
+              <span>${esc(c.role)}</span>
+            </div>
+          </td>
+          <td>
+            <strong>${fmtPct(sh, 1)}</strong>
+            <div class="decomp-mini"><span>P10–P90: ${fmtNumber(c.share_p10, 0)}–${fmtNumber(c.share_p90, 0)}%</span></div>
+          </td>
+          <td><strong>${fmtPct(pr * 100, 0)}</strong></td>
+          <td>
+            <div class="decomp-mini">
+              <span class="${pPts >= 0 ? "decomp-pos" : "decomp-neg"}">Party ${pPts >= 0 ? "+" : ""}${fmtNumber(pPts, 1)}</span>
+              <span class="${lPts >= 0 ? "decomp-pos" : "decomp-neg"}">Local ${lPts >= 0 ? "+" : ""}${fmtNumber(lPts, 1)}</span>
+            </div>
+            <div class="decomp-mini"><span>2024 LS: ${fmtPct(dec.ls_2024_share_pct, 1)} · 2025 ZP: ${fmtPct(dec.zp_2025_share_pct, 1)}</span></div>
+          </td>
+        </tr>`;
+    })
+    .join("");
+
+  // Dynamic Flip Conditions if What-If sliders are active
+  let flipItems = lens?.flip_conditions || [];
+  let viewerWinProb = lens?.win_prob || 0;
+  let viewerShare = lens?.share_range_pct?.[1] || 0;
+  if (simLive) {
+    viewerWinProb = simLive.probs[vp] || 0;
+    viewerShare = simLive.shares[vp] || 0;
+    const isLead = simLive.leader === vp;
+    if (isLead) {
+      const rShare = simLive.shares[simLive.runner] || 0;
+      const m = viewerShare - rShare;
+      flipItems = [
+        `[What-If Active] ${partyLabel(vp)} now leads ${partyLabel(simLive.runner)} by ${fmtNumber(m, 1)} pts (~${fmtInt(Math.round((estPolled * m) / 100))} votes).`,
+        `Vulnerability Threshold: A ${fmtNumber(m / 2 + 0.3, 1)}% net swing toward ${partyLabel(simLive.runner)} flips the seat.`,
+      ];
+    } else {
+      const lShare = simLive.shares[simLive.leader] || 0;
+      const gap = lShare - viewerShare;
+      const need = gap / 2 + 0.5;
+      flipItems = [
+        `[What-If Active] ${partyLabel(vp)} trails ${partyLabel(simLive.leader)} by ${fmtNumber(gap, 1)} pts (~${fmtInt(Math.round((estPolled * gap) / 100))} votes).`,
+        `Direct Path: Shifting ${fmtNumber(need, 1)}% of polled votes (~${fmtInt(Math.round((estPolled * need) / 100))} voters) from ${partyLabel(simLive.leader)} to ${partyLabel(vp)} flips the lead.`,
+      ];
+    }
+  }
+
+  const tb = lens?.target_booths || {};
+  const sliderParties = ["BJP", "INC", "IND", "AAP", "RGP", "SHS"].concat(
+    ["MGP", "GFP"].filter((p) => (cands[p]?.share_p50 || 0) >= 2.0)
+  );
+
+  container.innerHTML = `
+    <div class="pred-infosheet">
+      <div class="pred-banner">
+        <div class="pred-metric">
+          <span>2027 Projected Winner <button type="button" class="info-btn" aria-label="About 2027 Projected Winner" data-info="The party most likely to win this seat across 10,000 Monte Carlo simulations, its win probability (%), and projected vote-share margin in percentage points and estimated votes.">?</button></span>
+          <strong style="color:${partyColor(favParty)}">${esc(partyLabel(favParty))} · ${fmtPct(favProb * 100, 0)}</strong>
+          <small>Margin ~${fmtNumber(marginPts, 1)} pts (~${fmtInt(marginVotes)} votes)</small>
+        </div>
+        <div class="pred-metric">
+          <span>Sitting MLA (2026 Official) <button type="button" class="info-btn" aria-label="About Sitting MLA" data-info="Official 2026 Goa Vidhan Sabha member and current party affiliation, including post-2022 party switches/mergers or vacant seats.">?</button></span>
+          <strong>${esc(mlaStatus)}</strong>
+          <small>${predAc.seat_status === "VACANT_EXPIRED" ? "Open seat dynamics" : "Includes post-2022 party status"}</small>
+        </div>
+        <div class="pred-metric">
+          <span>2027 Draft Roll &amp; Turnout <button type="button" class="info-btn" aria-label="About 2027 Draft Roll and Turnout" data-info="Total electors in the 2027 Draft Electoral Roll for this AC, plus estimated 2027 voter turnout (%) and projected polled votes.">?</button></span>
+          <strong>${fmtInt(predAc.electors_2027_draft)}</strong>
+          <small>Est. turnout ${fmtPct(predAc.est_turnout_pct, 1)} (~${fmtInt(estPolled)} votes)</small>
+        </div>
+        <div class="pred-metric">
+          <span>Primary Seat Driver <button type="button" class="info-btn" aria-label="About Primary Seat Driver" data-info="Whether this seat is driven more by Party Loyalty (MP/national wave) or Local Connections (MLA/personal vote), along with its competitiveness tier and region.">?</button></span>
+          <strong>${esc(predAc.driver_type)}</strong>
+          <small>${esc(predAc.competitiveness)} seat · ${esc(predAc.region)}</small>
+        </div>
+      </div>
+
+      <div class="lens-bar" role="group" aria-label="Select party lens">
+        <span class="lens-label">Pick your party lens: <button type="button" class="info-btn" aria-label="About party lens" data-info="Switches the strategic view below (flip conditions, campaign recommendations, and target booths) to the selected party's perspective.">?</button></span>
+        ${lensParties
+          .map(
+            (p) => `
+              <button type="button" class="lens-pill ${vp === p ? "is-active" : ""}" data-lens-party="${p}" style="--dot:${partyColor(p)}">
+                <i></i>${esc(partyLabel(p))}
+              </button>`
+          )
+          .join("")}
+      </div>
+
+      <div class="pred-grid">
+        <section class="pred-card">
+          <h4>6+ Candidate Slate &amp; Party-vs-Local Decomposition</h4>
+          <table class="slate-table">
+            <thead>
+              <tr>
+                <th>Party &amp; Candidate</th>
+                <th>Proj. Share <button type="button" class="info-btn" aria-label="About Projected Share and P10-P90" data-info="Median (P50) projected vote share. P10–P90 is the 80% confidence range (10th to 90th percentile) across 10,000 simulated elections.">?</button></th>
+                <th>Win % <button type="button" class="info-btn" aria-label="About Win Percentage" data-info="Percentage of 10,000 simulated elections where this candidate finishes 1st.">?</button></th>
+                <th>Party (MP) vs Local (MLA) <button type="button" class="info-btn" aria-label="About Party vs Local decomposition" data-info="Party (+/- pts): party loyalty baseline from MP/statewide strength. Local (+/- pts): candidate's personal/MLA ground advantage or drag. 2024 LS: party vote share in this AC segment in the 2024 Lok Sabha election. 2025 ZP: party vote share in the 2025 Zilla Panchayat election.">?</button></th>
+              </tr>
+            </thead>
+            <tbody>${slateRowsHtml}</tbody>
+          </table>
+        </section>
+
+        <section class="pred-card">
+          <h4>${esc(partyLabel(vp))} Lens · Win Chance ${fmtPct(viewerWinProb * 100, 1)} (${fmtPct(viewerShare, 1)} share) <button type="button" class="info-btn" aria-label="About Party Lens and Flip Conditions" data-info="Shows the selected party's win probability, projected share, and the exact vote-share swing or vote count needed to flip (or hold) the seat.">?</button></h4>
+          <ul class="flip-list">
+            ${flipItems.map((txt) => `<li class="flip-item">${esc(txt)}</li>`).join("")}
+          </ul>
+          <h4 style="margin-top:16px;">Actionable Campaign Recommendations <button type="button" class="info-btn" aria-label="About Campaign Recommendations" data-info="Data-driven strategic actions derived from historical Form 20 booths, MP-vs-MLA vote gaps, and 2026–2027 Draft Roll youth/growth trends.">?</button></h4>
+          <ul class="rec-list">
+            ${(lens?.recommendations || [])
+              .map(
+                (r) => `
+                  <li class="rec-item">
+                    <strong><span>${esc(r.lever)}</span><span class="rec-badge">${esc(r.priority)}</span></strong>
+                    <span>${esc(r.detail)}</span>
+                  </li>`
+              )
+              .join("") || `<li class="rec-item">No high-priority alerts for this party here.</li>`}
+          </ul>
+        </section>
+      </div>
+
+      <section class="pred-card">
+        <h4>Priority Target Polling Stations (Aggregate Booth Strategy · No PII) <button type="button" class="info-btn" aria-label="About Priority Target Polling Stations" data-info="Booth-level targeting using aggregate Form 20 results and 2027 Draft Roll counts only. No individual voter data (PII) is used.">?</button></h4>
+        <div class="booth-grid">
+          <div class="booth-col">
+            <h5>Razor-Thin Swing Booths <button type="button" class="info-btn" aria-label="About Razor-Thin Swing Booths" data-info="Polling stations with the smallest historical winning margins in Form 20 results—where small voter shifts can flip the booth.">?</button></h5>
+            ${(tb.swing_booths || [])
+              .map(
+                (b) => `
+                  <div class="booth-item">
+                    <b>Part ${b.part_number}: ${esc(b.ps_name)}</b>
+                    <span>${b.latest_hist_year} margin ${fmtPct(b.margin_pct, 1)} (${esc(partyLabel(b.latest_winner))}) · ${fmtInt(b.electors_2027)} electors</span>
+                  </div>`
+              )
+              .join("") || `<p class="muted-cell">Booth Form 20 data unavailable for this AC.</p>`}
+          </div>
+          <div class="booth-col">
+            <h5>${esc(partyLabel(vp))} Mobilization Strongholds <button type="button" class="info-btn" aria-label="About Mobilization Strongholds" data-info="Polling stations where the selected party historically achieved its highest vote shares—key for turnout maximization.">?</button></h5>
+            ${(tb.mobilization_strongholds || [])
+              .map(
+                (b) => `
+                  <div class="booth-item">
+                    <b>Part ${b.part_number}: ${esc(b.ps_name)}</b>
+                    <span>${esc(partyLabel(vp))} ${fmtPct(b.party_share_pct, 1)} (${b.latest_hist_year}) · ${fmtInt(b.electors_2027)} electors</span>
+                  </div>`
+              )
+              .join("") || `<p class="muted-cell">No historical stronghold booths logged for ${esc(partyLabel(vp))}.</p>`}
+          </div>
+          <div class="booth-col">
+            <h5>High-Growth &amp; Youth Booths <button type="button" class="info-btn" aria-label="About High-Growth and Youth Booths" data-info="Polling stations with the fastest elector growth from 2026 to the 2027 Draft Roll and the highest share of 18–25 year-old voters.">?</button></h5>
+            ${(tb.high_growth_youth_booths || [])
+              .map(
+                (b) => `
+                  <div class="booth-item">
+                    <b>Part ${b.part_number}: ${esc(b.ps_name)}</b>
+                    <span>Roll ${b.roll_growth_26_27_pct >= 0 ? "+" : ""}${fmtPct(b.roll_growth_26_27_pct, 1)} (26→27) · Youth 18–25: ${fmtPct(b.youth_pct, 1)}</span>
+                  </div>`
+              )
+              .join("")}
+          </div>
+        </div>
       </section>
-      <section class="profile-panel">
-        <h4>Who lives here</h4>
-        <div class="profile-demo">
-          <div class="demo-block">
-            <h5>Gender</h5>
-            <div class="demo-bar">
-              <span style="--segment:#b74b35;width:${(gender.female / genderTotal) * 100}%"></span>
-              <span style="--segment:#2f7f8f;width:${(gender.male / genderTotal) * 100}%"></span>
-              <span style="--segment:#cabda8;width:${(gender.unknown / genderTotal) * 100}%"></span>
-              <span style="--segment:#c39a4b;width:${(gender.third / genderTotal) * 100}%"></span>
-            </div>
-            <div class="demo-legend">
-              <span><i style="--dot:#b74b35"></i>Female ${fmtPct((gender.female / genderTotal) * 100)}</span>
-              <span><i style="--dot:#2f7f8f"></i>Male ${fmtPct((gender.male / genderTotal) * 100)}</span>
-              <span><i style="--dot:#cabda8"></i>Unknown ${fmtPct((gender.unknown / genderTotal) * 100)}</span>
-            </div>
+
+      <section class="whatif-box">
+        <div class="whatif-head">
+          <div>
+            <h4>Live "What-If" Constituency Simulator <button type="button" class="info-btn" aria-label="About Live What-If Simulator" data-info="Adjust any party's vote share by -15 to +15 percentage points to simulate local momentum or ground shifts; all win probabilities and flip conditions recalculate live.">?</button></h4>
+            <small class="muted-cell">Adjust local candidate momentum or ground shifts (-15 to +15 pts) to re-score this seat live.</small>
           </div>
-          <div class="demo-block">
-            <h5>Age bands</h5>
-            <div class="age-bars">${ageBars}</div>
-          </div>
-          <div class="demo-block">
-            <h5>Party vote-share history</h5>
-            <div class="profile-chart" id="acPartyChart"></div>
-            <div class="party-legend" id="acPartyLegend"></div>
-          </div>
+          <button type="button" class="profile-tab" id="resetWhatIfBtn">Reset</button>
+        </div>
+        <div class="whatif-sliders">
+          ${sliderParties
+            .map((p) => {
+              const val = Number(acDeltas[p] || 0);
+              return `
+                <div class="whatif-row">
+                  <label for="wi_${p}"><span>${esc(partyLabel(p))}</span><span>${val >= 0 ? "+" : ""}${val.toFixed(1)} pts</span></label>
+                  <input id="wi_${p}" type="range" min="-15" max="15" step="0.5" value="${val}" data-whatif-party="${p}" />
+                </div>`;
+            })
+            .join("")}
         </div>
       </section>
     </div>
   `;
-  renderAcPartyChart(ac);
+
+  container.querySelectorAll("[data-lens-party]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.viewerParty = btn.dataset.lensParty;
+      renderAcPredictionTab(ac, predAc);
+    });
+  });
+
+  container.querySelectorAll("[data-whatif-party]").forEach((inp) => {
+    inp.addEventListener("input", () => {
+      state.whatIfDeltas[ac.ac_no] = state.whatIfDeltas[ac.ac_no] || {};
+      state.whatIfDeltas[ac.ac_no][inp.dataset.whatifParty] = Number(inp.value);
+      renderAcPredictionTab(ac, predAc);
+    });
+  });
+
+  const resetBtn = $("resetWhatIfBtn");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      delete state.whatIfDeltas[ac.ac_no];
+      renderAcPredictionTab(ac, predAc);
+    });
+  }
+  activateInfoButtons(container);
 }
 
 function renderAcPartyChart(ac) {
@@ -883,8 +1275,16 @@ function renderAcPartyChart(ac) {
 
 function computeSwingSeats(swing) {
   const tally = {};
+  const pair = state.alliance && state.alliance !== "none" ? state.alliance.split("+") : null;
   state.data.forecast.acs.forEach((ac) => {
     const shares = { ...ac.baseline };
+    if (pair && pair.length === 2) {
+      const [lead, junior] = pair;
+      const jShare = shares[junior] || 0;
+      shares[lead] = (shares[lead] || 0) + jShare * 0.9;
+      shares.OTH = (shares.OTH || 0) + jShare * 0.1;
+      shares[junior] = 0;
+    }
     const transfer = swing / 100;
     shares.BJP = Math.max(0, (shares.BJP || 0) + transfer);
     shares.INC = Math.max(0, (shares.INC || 0) - transfer);
@@ -911,6 +1311,9 @@ function renderForecast() {
     document.querySelectorAll(".preset").forEach((button) => {
       button.classList.toggle("is-active", Number(button.dataset.swing) === swing);
     });
+    document.querySelectorAll(".alliance-btn").forEach((button) => {
+      button.classList.toggle("is-active", button.dataset.alliance === state.alliance);
+    });
     renderSwingSeats(computeSwingSeats(swing));
     renderSwingCurve(swing);
   };
@@ -922,14 +1325,18 @@ function renderForecast() {
       update();
     });
   });
+  document.querySelectorAll(".alliance-btn").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.alliance = button.dataset.alliance;
+      update();
+    });
+  });
   update();
   renderSeatRanges();
   renderWinGrid();
-  const note = state.data.forecast.method.note;
-  if (note) {
-    $("forecastMethod").innerHTML = `<strong>How the scenario works.</strong> Baseline vote share is 35% of 2017 plus 65% of 2022, normalised in every constituency. The simulation adds a shared state swing and local variation, then picks the winner in each of ${fmtInt(
-      state.data.forecast.simulations
-    )} runs. It does not know candidate lists, alliances, campaign events, or opinion polls. ${esc(note)}`;
+  const note = state.data.forecast.method;
+  if (note && note.baseline) {
+    $("forecastMethod").innerHTML = `<strong>How the 2027 model works.</strong> ${esc(note.baseline)} ${esc(note.uncertainty || "")}`;
   }
 }
 
@@ -1107,9 +1514,9 @@ function renderWinGrid() {
 function renderMethod() {
   const { meta, forecast } = state.data;
   $("methodSources").innerHTML = meta.sources.map((source) => esc(source)).join("<br>");
-  $("methodUpdated").innerHTML = `Data snapshot: <strong>${esc(meta.last_updated_label)}</strong>.<br>Forecast: ${fmtInt(
+  $("methodUpdated").innerHTML = `Snapshot: <strong>${esc(meta.last_updated_label)}</strong>.<br>${fmtInt(
     forecast.simulations
-  )} scenarios, generated for public exploration.`;
+  )} scenario runs.`;
 }
 
 async function loadData() {
@@ -1134,11 +1541,16 @@ function setupGlobalClicks() {
     }
     const acNo = Number(target.dataset.ac);
     const inPicker = target.closest("#acResults");
+    const inWinGrid = target.closest("#winGrid");
     const isActualClick = event.type === "click";
-    if (isActualClick) selectAc(acNo, !inPicker);
+    if (isActualClick) selectAc(acNo, !inPicker, inWinGrid ? "prediction" : null);
   });
 
   document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      hideTooltip();
+      return;
+    }
     if (event.key !== "Enter" && event.key !== " ") return;
     const target = event.target.closest("[data-ac]");
     if (!target || target.tagName === "BUTTON") return;
@@ -1150,6 +1562,7 @@ function setupGlobalClicks() {
 function init() {
   tooltipEl = $("chartTooltip");
   setupGlobalClicks();
+  activateInfoButtons();
   window.addEventListener("scroll", hideTooltip, { passive: true });
   loadData();
 }
